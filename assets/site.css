@@ -533,6 +533,20 @@ h3 {
   margin-top: 20px;
 }
 
+.pwa-title {
+  margin-bottom: 10px;
+  font-size: clamp(1.8rem, 4vw, 2.6rem);
+}
+
+.pwa-title-link {
+  color: inherit;
+  text-decoration: none;
+}
+
+.pwa-title-link:hover {
+  text-decoration: underline;
+}
+
 .pwa-summary {
   margin-bottom: 12px;
   color: var(--text);

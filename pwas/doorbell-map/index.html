@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Doorbell Map | Flux76 Web apps</title>
+  <meta name="description" content="An interactive neighbourhood map where every house is green, red or not marked.">
+  <meta name="author" content="Flux76">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <meta property="og:title" content="Doorbell Map">
+  <meta property="og:description" content="An interactive neighbourhood map where every house is green, red or not marked.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://flux76.app/pwas/doorbell-map/">
+  <meta property="og:site_name" content="Flux76 Apps">
+  <meta property="og:image" content="https://flux76.app/assets/img/pwas/doorbell-map.png">
+  <meta property="og:image:width" content="512">
+  <meta property="og:image:height" content="512">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Doorbell Map">
+  <meta name="twitter:description" content="An interactive neighbourhood map where every house is green, red or not marked.">
+  <meta name="twitter:image" content="https://flux76.app/assets/img/pwas/doorbell-map.png">
+  <link rel="canonical" href="https://flux76.app/pwas/doorbell-map/">
+  <link rel="icon" href="/assets/img/pwas/doorbell-map.png" type="image/png" sizes="512x512">
+  <link rel="apple-touch-icon" href="/assets/img/pwas/doorbell-map.png">
+  <link rel="stylesheet" href="/assets/site.css">
+  <script type="application/ld+json">
+    { "@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Doorbell Map", "description": "An interactive neighbourhood map where every house is green, red or not marked.", "url": "https://flux76.app/pwas/doorbell-map/", "image": "https://flux76.app/assets/img/pwas/doorbell-map.png", "operatingSystem": "Docker", "isPartOf": { "@id": "https://flux76.app/pwas/#webpage" } }
+  </script>
+  <script>
+    (() => {
+      const theme = localStorage.getItem("flux76-theme");
+      if (theme === "light" || theme === "dark") {
+        document.documentElement.dataset.theme = theme;
+      }
+    })();
+  </script>
+</head>
+<body data-page="pwas">
+  <header class="site-header">
+    <nav class="shell nav" aria-label="Primary">
+      <a class="brand" href="/" aria-label="Flux76 Apps">
+        <img class="logo-light" src="/assets/img/flux76-lockup-light.svg" alt="Flux76" width="1360" height="360">
+        <img class="logo-dark" src="/assets/img/flux76-lockup-dark.svg" alt="Flux76" width="1360" height="360">
+        <img class="logo-mark" src="/assets/img/flux76-mark.svg" alt="Flux76" width="360" height="360">
+      </a>
+      <div class="nav-actions">
+        <a class="back-link" href="/pwas/" data-i18n="home_more">All web apps</a>
+        <select class="control language-select" aria-label="Language">
+          <option value="en">English</option>
+          <option value="nl">Nederlands</option>
+        </select>
+        <select class="control theme-select" aria-label="Appearance">
+          <option value="system">System</option>
+          <option value="light">Light</option>
+          <option value="dark">Dark</option>
+        </select>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+
+    <section class="apps-section" aria-label="Web apps">
+      <div class="shell">
+        <article class="pwa-card" id="doorbell-map">
+          <img class="app-icon" src="/assets/img/pwas/doorbell-map.png" alt="" width="512" height="512">
+          <div class="pwa-body">
+            <p class="app-meta" data-i18n="doorbell-map_meta">Self-hosted · Neighbourhood map</p>
+            <h1 class="pwa-title">Doorbell Map</h1>
+            <p class="app-summary pwa-summary" data-i18n="doorbell-map_summary">An interactive neighbourhood map where every house is green, red or not marked.</p>
+            <p class="app-summary" data-i18n="doorbell-map_text">For events such as Halloween or St. Martin's Day: which houses want visitors to ring the bell. Residents mark their own house, the admin approves it. Works offline, can be printed as a PDF and is installable on a phone. Dutch and English.</p>
+            <div class="pwa-links">
+            <a class="pwa-link" href="https://github.com/helmerzNL/Doorbell-Map" rel="noopener" data-i18n="label_github">GitHub</a>
+            <a class="pwa-link" href="https://github.com/helmerzNL/Doorbell-Map#deploy-it-yourself-with-docker" rel="noopener" data-i18n="label_guide">Install guide</a>
+            </div>
+          </div>
+        </article>
+
+        <p class="coming-note" data-i18n="note">These apps are self-hosted: there is no public instance to sign up for. Follow the install guide in each repository to run your own.</p>
+      </div>
+    </section>
+
+    <section class="benefits" aria-labelledby="how-title">
+      <div class="shell">
+        <h2 id="how-title" data-i18n="how_title">How installing works</h2>
+        <div class="benefit-grid">
+          <div class="benefit"><span class="benefit-number">01</span><h3 data-i18n="how_1_title">Host it</h3><p data-i18n="how_1_text">Run the app with Docker on a server or NAS of your own. Some also run as a Home Assistant app.</p></div>
+          <div class="benefit"><span class="benefit-number">02</span><h3 data-i18n="how_2_title">Open it</h3><p data-i18n="how_2_text">Open the address of your server in a browser on your phone, tablet or computer.</p></div>
+          <div class="benefit"><span class="benefit-number">03</span><h3 data-i18n="how_3_title">Install it</h3><p data-i18n="how_3_text">Choose Add to Home Screen or Install in the browser menu. The app then opens full screen with its own icon.</p></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <p>&copy; <span data-current-year></span> Flux76</p>
+      <div class="footer-links">
+        <a href="/">Apps</a>
+        <a href="https://flux76.com">Flux76.com</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/assets/site.js"></script>
+</body>
+</html>
