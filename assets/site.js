@@ -171,6 +171,11 @@ const SITE_COPY = {
   }
 };
 
+// Pages that offer only some languages (the web-apps copy exists in English and Dutch).
+const ONLY_LANGUAGES = {
+  pwas: ["en", "nl"]
+};
+
 const pageName = document.body.dataset.page;
 let languageRequest = 0;
 
@@ -178,11 +183,16 @@ let languageRequest = 0;
 // (same files as discvault.eu); "colors" is the Colors of the Day page copy.
 const LOCALE_SOURCES = {
   discvault: (language) => `/assets/locales/${language}.json`,
-  colors: (language) => `/assets/locales/colors-of-the-day/${language}.json`
+  colors: (language) => `/assets/locales/colors-of-the-day/${language}.json`,
+  pwas: (language) => `/assets/locales/pwas/${language}.json`
 };
 
+// Sources that fall back to English where a language has no translation.
+const FALLBACK_SOURCES = ["pwas"];
+
 const PAGE_LOCALES = {
-  home: ["discvault", "colors"],
+  home: ["discvault", "colors", "pwas"],
+  pwas: ["pwas"],
   discvault: ["discvault"],
   "colors-of-the-day": ["colors"]
 };
@@ -190,7 +200,10 @@ const PAGE_LOCALES = {
 async function loadLocales(language) {
   const sources = PAGE_LOCALES[pageName] || [];
   const entries = await Promise.all(sources.map(async (source) => {
-    const response = await fetch(LOCALE_SOURCES[source](language));
+    let response = await fetch(LOCALE_SOURCES[source](language));
+    if (!response.ok && FALLBACK_SOURCES.includes(source)) {
+      response = await fetch(LOCALE_SOURCES[source]("en"));
+    }
     if (!response.ok) {
       throw new Error(`Unable to load ${source} locale ${language}: HTTP ${response.status}`);
     }
@@ -200,7 +213,8 @@ async function loadLocales(language) {
 }
 
 // The languages this page offers.
-const pageLanguages = LANGUAGES.concat(EXTRA_LANGUAGES[pageName] || []);
+const pageLanguages = ONLY_LANGUAGES[pageName]
+  || LANGUAGES.concat(EXTRA_LANGUAGES[pageName] || []);
 
 // The page's own spelling of a language code, or undefined when it does not offer it.
 function supportedLanguage(code) {
@@ -243,8 +257,18 @@ function pageCopy(language, locales) {
       app_description: locale.routes.ios.body,
       cotd_platform: locales.colors.home_platform,
       cotd_description: locales.colors.home_description,
-      coming_note: site.coming
+      coming_note: site.coming,
+      pwa_home_title: locales.pwas.home_title,
+      pwa_home_more: locales.pwas.home_more,
+      pwa_mealieshopper_summary: locales.pwas.mealieshopper_summary,
+      pwa_hitradar_summary: locales.pwas.hitradar_summary,
+      "pwa_doorbell-map_summary": locales.pwas["doorbell-map_summary"],
+      "pwa_3dprint-pricing_summary": locales.pwas["3dprint-pricing_summary"]
     };
+  }
+
+  if (pageName === "pwas") {
+    return locales.pwas;
   }
 
   if (pageName === "colors-of-the-day") {

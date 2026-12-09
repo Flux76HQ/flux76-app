@@ -28,12 +28,15 @@ python3 -m http.server 8000
 index.html                      # rustig overzicht van alle apps
 discvault/index.html            # DiscVault-promotiepagina
 colors-of-the-day/index.html    # Colors of the Day-promotiepagina
+pwas/index.html                 # overzicht van de zelf te hosten web-apps (PWA): MealieShopper, HitRadar, Doorbell Map, 3D Print Pricing
 colors-of-the-day/privacy/      # privacybeleid (Engels; nl/ is de Nederlandse versie)
 assets/site.css                 # gedeelde responsieve vormgeving
 assets/colors-of-the-day.css    # Colors of the Day-vormgeving (eigen designsysteem)
 assets/site.js                  # taal- en weergavevoorkeuren
 assets/locales/                 # gedeelde DiscVault-locales (20 talen)
 assets/locales/colors-of-the-day/ # Colors of the Day-teksten (20 talen)
+assets/locales/pwas/            # teksten van de web-appspagina (en, nl; andere talen vallen terug op en)
+assets/img/pwas/                # app-iconen van de web-apps
 assets/fonts/manrope/           # Manrope (SIL OFL), zelf gehost voor Colors of the Day
 assets/img/colors-of-the-day/   # appicoon, merkteken (licht/donker) en social preview
 favicon.svg, og-image.png       # merk-assets (uit flux76.com)
