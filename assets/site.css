@@ -340,6 +340,7 @@ h3 {
 }
 
 .card-action {
+  text-decoration: none;
   display: inline-flex;
   min-height: 44px;
   align-items: center;
@@ -483,6 +484,91 @@ h3 {
   color: var(--text-2);
   font-size: clamp(1.05rem, 2vw, 1.2rem);
   line-height: 1.7;
+}
+
+/* Web apps (PWA) */
+.pwa-section {
+  padding-top: 0;
+}
+
+.pwa-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.pwa-grid .app-card + .app-card {
+  margin-top: 0;
+}
+
+.app-card-compact {
+  grid-template-columns: auto 1fr;
+  min-height: 0;
+  padding: clamp(20px, 3vw, 28px);
+}
+
+.app-card-compact .app-icon {
+  width: clamp(56px, 7vw, 72px);
+}
+
+.app-card-compact h3 {
+  margin-bottom: 6px;
+  font-size: 1.25rem;
+}
+
+.pwa-card {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  align-items: start;
+  gap: clamp(20px, 4vw, 40px);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-card);
+  background: var(--surface);
+  box-shadow: var(--shadow-card);
+  padding: clamp(24px, 4vw, 40px);
+  scroll-margin-top: 24px;
+}
+
+.pwa-card + .pwa-card {
+  margin-top: 20px;
+}
+
+.pwa-summary {
+  margin-bottom: 12px;
+  color: var(--text);
+  font-weight: 600;
+}
+
+.pwa-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 20px;
+  margin-top: 20px;
+}
+
+.pwa-link {
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  color: var(--accent-bright);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.pwa-link::after {
+  content: "\2197";
+  margin-left: 6px;
+}
+
+.pwa-link:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 780px) {
+  .pwa-grid,
+  .pwa-card {
+    grid-template-columns: 1fr;
+  }
 }
 
 .site-footer {

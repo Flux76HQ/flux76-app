@@ -7,6 +7,7 @@
 - Flux76 Apps catalog: https://flux76.app/
 - DiscVault product page: https://flux76.app/discvault/
 - Colors of the Day product page: https://flux76.app/colors-of-the-day/
+- Web apps (PWA) overview: https://flux76.app/pwas/
 - Flux76 company website: https://flux76.com/
 
 ## DiscVault
@@ -60,6 +61,15 @@ Colors of the Day is a daily colour memory game for iPhone, available for free o
 - The daily puzzle and sharing are free. There is no advertising.
 - No account, no advertising, no tracking. Game history, streak and settings stay on the device; with iCloud sync on (the default, can be turned off in the app) the game history is also kept in the player's own iCloud, which Flux76 cannot access.
 - After a finished day the app sends the day's total, the day number and a random install code to Flux76's server (Supabase, region Ireland) to show how the score compares with other players; rows with that code are deleted after 400 days. For the world leaderboards (today, this week, best run, best day ever) the app sends a few numbers without the code, and the leaderboards show scores without names or codes. Signed-in Game Center players also send the daily score and best streak to Apple's leaderboards.
+
+## Web apps (PWA)
+
+Self-hosted, installable web apps (Docker; some also as a Home Assistant app). There is no public instance: each is run on the user's own server and added to the home screen from the browser. Overview: https://flux76.app/pwas/
+
+- MealieShopper: plans a week menu from Mealie and fills a basket at Albert Heijn, Picnic, Jumbo or Crisp. Free and open source (MIT). Website: https://mealieshopper.nl/ , source: https://github.com/helmerzNL/MealieShopper
+- HitRadar: collects, searches and analyses hit charts such as the Top 2000 and Top 40. Website: https://hitradar.nl/ , source: https://github.com/helmerzNL/HitRadar
+- Doorbell Map: interactive neighbourhood map with green, red or unmarked houses, for events such as Halloween. Source: https://github.com/helmerzNL/Doorbell-Map
+- 3D Print Pricing: cost calculator, filament stock and orders for 3D-print businesses (in development). Source: https://github.com/Flux76HQ/3dprint_pricing
 
 ## Source guidance
 

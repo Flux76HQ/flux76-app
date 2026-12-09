@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Web apps (PWA) | Flux76 Apps</title>
+  <meta name="description" content="Self-hosted, installable web apps by Flux76: MealieShopper, HitRadar, Doorbell Map and 3D Print Pricing. Run them on your own server and add them to your home screen.">
+  <meta name="author" content="Flux76">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <meta property="og:title" content="Flux76 web apps (PWA)">
+  <meta property="og:description" content="Self-hosted, installable web apps: MealieShopper, HitRadar, Doorbell Map and 3D Print Pricing.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://flux76.app/pwas/">
+  <meta property="og:site_name" content="Flux76 Apps">
+  <meta property="og:image" content="https://flux76.app/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Flux76 web apps (PWA)">
+  <meta name="twitter:description" content="Self-hosted, installable web apps: MealieShopper, HitRadar, Doorbell Map and 3D Print Pricing.">
+  <meta name="twitter:image" content="https://flux76.app/og-image.png">
+  <link rel="canonical" href="https://flux76.app/pwas/">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/site.css">
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "CollectionPage",
+      "@id": "https://flux76.app/pwas/#webpage",
+      "url": "https://flux76.app/pwas/",
+      "name": "Flux76 web apps (PWA)",
+      "isPartOf": { "@id": "https://flux76.app/#website" },
+      "inLanguage": "en",
+      "mainEntity": {
+        "@type": "ItemList",
+        "numberOfItems": 4,
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "item": { "@type": "SoftwareApplication", "name": "MealieShopper", "url": "https://mealieshopper.nl/", "applicationCategory": "LifestyleApplication", "operatingSystem": "Docker, Home Assistant", "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR" } } },
+          { "@type": "ListItem", "position": 2, "item": { "@type": "SoftwareApplication", "name": "HitRadar", "url": "https://hitradar.nl/", "applicationCategory": "MultimediaApplication", "operatingSystem": "Docker", "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR" } } },
+          { "@type": "ListItem", "position": 3, "item": { "@type": "SoftwareApplication", "name": "Doorbell Map", "url": "https://github.com/helmerzNL/Doorbell-Map", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Docker" } },
+          { "@type": "ListItem", "position": 4, "item": { "@type": "SoftwareApplication", "name": "3D Print Pricing", "url": "https://github.com/Flux76HQ/3dprint_pricing", "applicationCategory": "BusinessApplication", "operatingSystem": "Docker, Home Assistant" } }
+        ]
+      }
+    }
+  </script>
+  <script>
+    (() => {
+      const theme = localStorage.getItem("flux76-theme");
+      if (theme === "light" || theme === "dark") {
+        document.documentElement.dataset.theme = theme;
+      }
+    })();
+  </script>
+</head>
+<body data-page="pwas">
+  <header class="site-header">
+    <nav class="shell nav" aria-label="Primary">
+      <a class="brand" href="/" aria-label="Flux76 Apps">
+        <img class="logo-light" src="/assets/img/flux76-lockup-light.svg" alt="Flux76" width="1360" height="360">
+        <img class="logo-dark" src="/assets/img/flux76-lockup-dark.svg" alt="Flux76" width="1360" height="360">
+        <img class="logo-mark" src="/assets/img/flux76-mark.svg" alt="Flux76" width="360" height="360">
+      </a>
+      <div class="nav-actions">
+        <a class="back-link" href="/">Apps</a>
+        <select class="control language-select" aria-label="Language">
+          <option value="en">English</option>
+          <option value="nl">Nederlands</option>
+        </select>
+        <select class="control theme-select" aria-label="Appearance">
+          <option value="system">System</option>
+          <option value="light">Light</option>
+          <option value="dark">Dark</option>
+        </select>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="shell hero-copy">
+        <p class="eyebrow" data-i18n="page_eyebrow">Self-hosted web apps</p>
+        <h1 data-i18n="page_title">Web apps (PWA)</h1>
+        <p class="hero-lede" data-i18n="page_lede">Installable apps that run in the browser and on your home screen. You host them yourself, on your own server, with no account and no tracking by Flux76.</p>
+      </div>
+    </section>
+
+    <section class="apps-section" aria-label="Web apps">
+      <div class="shell">
+        <article class="pwa-card" id="mealieshopper">
+          <img class="app-icon" src="/assets/img/pwas/mealieshopper.png" alt="" width="512" height="512">
+          <div class="pwa-body">
+            <p class="app-meta" data-i18n="mealieshopper_meta">Self-hosted · Free and open source</p>
+            <h3>MealieShopper</h3>
+            <p class="app-summary pwa-summary" data-i18n="mealieshopper_summary">Plan your week menu in Mealie and put the groceries in your basket at Albert Heijn, Picnic, Jumbo or Crisp.</p>
+            <p class="app-summary" data-i18n="mealieshopper_text">MealieShopper reads your week menu from Mealie, looks up every ingredient at the supermarket, works out servings and pack sizes and shows the result for you to check. You do the ordering yourself. It also searches, saves and imports recipes. Dutch and English.</p>
+            <div class="pwa-links">
+            <a class="pwa-link" href="https://github.com/helmerzNL/MealieShopper" rel="noopener" data-i18n="label_github">GitHub</a>
+            <a class="pwa-link" href="https://mealieshopper.nl/" rel="noopener" data-i18n="label_website">Website</a>
+            <a class="pwa-link" href="https://github.com/helmerzNL/MealieShopper#getting-started" rel="noopener" data-i18n="label_guide">Install guide</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="pwa-card" id="hitradar">
+          <img class="app-icon" src="/assets/img/pwas/hitradar.png" alt="" width="512" height="512">
+          <div class="pwa-body">
+            <p class="app-meta" data-i18n="hitradar_meta">Self-hosted · Free</p>
+            <h3>HitRadar</h3>
+            <p class="app-summary pwa-summary" data-i18n="hitradar_summary">Collect, search and analyse hit charts such as the Top 2000 and the Top 40 in one library.</p>
+            <p class="app-summary" data-i18n="hitradar_text">Import chart editions from PDF, Excel or CSV, or fetch official archives. See how every track and artist performed over the years, compare editions side by side and give AI assistants read-only access through MCP. Six languages.</p>
+            <div class="pwa-links">
+            <a class="pwa-link" href="https://github.com/helmerzNL/HitRadar" rel="noopener" data-i18n="label_github">GitHub</a>
+            <a class="pwa-link" href="https://hitradar.nl/" rel="noopener" data-i18n="label_website">Website</a>
+            <a class="pwa-link" href="https://github.com/helmerzNL/HitRadar#installation-self-hosted" rel="noopener" data-i18n="label_guide">Install guide</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="pwa-card" id="doorbell-map">
+          <img class="app-icon" src="/assets/img/pwas/doorbell-map.png" alt="" width="512" height="512">
+          <div class="pwa-body">
+            <p class="app-meta" data-i18n="doorbell-map_meta">Self-hosted · Neighbourhood map</p>
+            <h3>Doorbell Map</h3>
+            <p class="app-summary pwa-summary" data-i18n="doorbell-map_summary">An interactive neighbourhood map where every house is green, red or not marked.</p>
+            <p class="app-summary" data-i18n="doorbell-map_text">For events such as Halloween or St. Martin's Day: which houses want visitors to ring the bell. Residents mark their own house, the admin approves it. Works offline, can be printed as a PDF and is installable on a phone. Dutch and English.</p>
+            <div class="pwa-links">
+            <a class="pwa-link" href="https://github.com/helmerzNL/Doorbell-Map" rel="noopener" data-i18n="label_github">GitHub</a>
+            <a class="pwa-link" href="https://github.com/helmerzNL/Doorbell-Map#deploy-it-yourself-with-docker" rel="noopener" data-i18n="label_guide">Install guide</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="pwa-card" id="3dprint-pricing">
+          <img class="app-icon" src="/assets/img/pwas/3dprint-pricing.png" alt="" width="512" height="512">
+          <div class="pwa-body">
+            <p class="app-meta" data-i18n="3dprint-pricing_meta">Self-hosted · In development</p>
+            <h3>3D Print Pricing</h3>
+            <p class="app-summary pwa-summary" data-i18n="3dprint-pricing_summary">The cost calculator for 3D-print businesses: price a print, track filament stock, turn orders into invoices.</p>
+            <p class="app-summary" data-i18n="3dprint-pricing_text">Filament, machine time, energy and printer depreciation add up to a cost price. Read grams and print time straight from a sliced 3MF, scan filament barcodes and keep your customer orders in one place. Dutch and English.</p>
+            <div class="pwa-links">
+            <a class="pwa-link" href="https://github.com/Flux76HQ/3dprint_pricing" rel="noopener" data-i18n="label_github">GitHub</a>
+            <a class="pwa-link" href="https://github.com/Flux76HQ/3dprint_pricing#getting-started" rel="noopener" data-i18n="label_guide">Install guide</a>
+            </div>
+          </div>
+        </article>
+
+        <p class="coming-note" data-i18n="note">These apps are self-hosted: there is no public instance to sign up for. Follow the install guide in each repository to run your own.</p>
+      </div>
+    </section>
+
+    <section class="benefits" aria-labelledby="how-title">
+      <div class="shell">
+        <h2 id="how-title" data-i18n="how_title">How installing works</h2>
+        <div class="benefit-grid">
+          <div class="benefit"><span class="benefit-number">01</span><h3 data-i18n="how_1_title">Host it</h3><p data-i18n="how_1_text">Run the app with Docker on a server or NAS of your own. Some also run as a Home Assistant app.</p></div>
+          <div class="benefit"><span class="benefit-number">02</span><h3 data-i18n="how_2_title">Open it</h3><p data-i18n="how_2_text">Open the address of your server in a browser on your phone, tablet or computer.</p></div>
+          <div class="benefit"><span class="benefit-number">03</span><h3 data-i18n="how_3_title">Install it</h3><p data-i18n="how_3_text">Choose Add to Home Screen or Install in the browser menu. The app then opens full screen with its own icon.</p></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <p>&copy; <span data-current-year></span> Flux76</p>
+      <div class="footer-links">
+        <a href="/">Apps</a>
+        <a href="https://flux76.com">Flux76.com</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/assets/site.js"></script>
+</body>
+</html>
