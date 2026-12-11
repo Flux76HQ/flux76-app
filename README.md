@@ -35,7 +35,7 @@ coreborn/privacy/               # Coreborn-privacybeleid (Engels; nl/ is de Nede
 assets/site.css                 # gedeelde responsieve vormgeving
 assets/colors-of-the-day.css    # Colors of the Day-vormgeving (eigen designsysteem)
 assets/coreborn.css             # Coreborn-vormgeving (altijd donker, systeemlettertypen)
-assets/img/coreborn/            # Coreborn-appicoon en screenshots
+assets/img/coreborn/            # Coreborn-appicoon, screenshots en deelafbeelding (og.jpg, 1200×630)
 assets/site.js                  # taal- en weergavevoorkeuren
 assets/locales/                 # gedeelde DiscVault-locales (20 talen)
 assets/locales/colors-of-the-day/ # Colors of the Day-teksten (20 talen)
