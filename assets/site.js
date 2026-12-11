@@ -360,6 +360,14 @@ function reportLanguageError(error) {
 }
 
 function applyTheme(theme) {
+  // A page can fix its own look (data-force-theme="dark" on <body>, used by
+  // Coreborn). It then ignores, and does not overwrite, the visitor's choice.
+  const forced = document.body.dataset.forceTheme;
+  if (forced === "light" || forced === "dark") {
+    document.documentElement.dataset.theme = forced;
+    return;
+  }
+
   if (theme === "light" || theme === "dark") {
     document.documentElement.dataset.theme = theme;
   } else {
