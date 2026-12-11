@@ -30,8 +30,12 @@ discvault/index.html            # DiscVault-promotiepagina
 colors-of-the-day/index.html    # Colors of the Day-promotiepagina
 pwas/index.html                 # overzicht van de zelf te hosten web-apps (PWA): MealieShopper, HitRadar, Doorbell Map, 3D Print Pricing
 colors-of-the-day/privacy/      # privacybeleid (Engels; nl/ is de Nederlandse versie)
+coreborn/index.html             # Coreborn-promotiepagina (Engels; nl/ is de Nederlandse versie)
+coreborn/privacy/               # Coreborn-privacybeleid (Engels; nl/ is de Nederlandse versie)
 assets/site.css                 # gedeelde responsieve vormgeving
 assets/colors-of-the-day.css    # Colors of the Day-vormgeving (eigen designsysteem)
+assets/coreborn.css             # Coreborn-vormgeving (altijd donker, systeemlettertypen)
+assets/img/coreborn/            # Coreborn-appicoon en screenshots
 assets/site.js                  # taal- en weergavevoorkeuren
 assets/locales/                 # gedeelde DiscVault-locales (20 talen)
 assets/locales/colors-of-the-day/ # Colors of the Day-teksten (20 talen)
