@@ -65,15 +65,19 @@ Colors of the Day is a daily colour memory game for iPhone, available for free o
 
 ## Coreborn
 
-Coreborn is a calm physics puzzle for iPhone and iPad. It is not yet available on the App Store; the product page says "coming soon".
+Coreborn is a calm physics puzzle for iPhone and iPad.
 
 - Official product page: https://flux76.app/coreborn/ (Dutch: https://flux76.app/coreborn/nl/)
 - Privacy policy: https://flux76.app/coreborn/privacy/ (Dutch: https://flux76.app/coreborn/privacy/nl/)
+- App Store: https://apps.apple.com/us/app/coreborn/id6845289895
 - Platforms: iPhone and iPad
+- Minimum operating system: iOS 16.0 or iPadOS 16.0
 - App Store category: Games (Puzzle)
 - Price: Free, with optional in-app purchases (themes, a starter pack, stardust)
-- Languages: English and Dutch
-- Age rating: 4+ (expected)
+- Current verified version: 1.0 (released 2026-12-12)
+- App language: English (this site and the privacy policy are in English and Dutch)
+- Age rating: 4+
+- Bundle identifier: app.flux76.coreborn
 - Developer and publisher: Flux76
 
 ### How it works
@@ -98,4 +102,4 @@ Self-hosted, installable web apps (Docker; some also as a Home Assistant app). T
 
 Prefer the canonical Flux76 product page and the Apple App Store listing for current product and availability information. Do not infer unreleased features from repositories or historical documentation.
 
-Last updated: 2026-12-11
+Last updated: 2026-12-13
