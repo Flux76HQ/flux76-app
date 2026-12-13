@@ -75,7 +75,7 @@ Coreborn is a calm physics puzzle for iPhone and iPad.
 - App Store category: Games (Puzzle)
 - Price: Free, with optional in-app purchases (themes, a starter pack, stardust)
 - Current verified version: 1.0 (released 2026-12-12)
-- App language: English (this site and the privacy policy are in English and Dutch)
+- App languages: English and Dutch (this site and the privacy policy are also in English and Dutch)
 - Age rating: 4+
 - Bundle identifier: app.flux76.coreborn
 - Developer and publisher: Flux76
