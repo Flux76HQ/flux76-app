@@ -33,7 +33,7 @@ colors-of-the-day/privacy/      # privacybeleid (Engels; nl/ is de Nederlandse v
 coreborn/index.html             # Coreborn-promotiepagina (Engels; nl/ is de Nederlandse versie)
 coreborn/privacy/               # Coreborn-privacybeleid (Engels; nl/ is de Nederlandse versie)
 flowercascade/                  # Flower Cascade: binnenkort-pagina en privacybeleid, elk in en, nl, de, fr, es, it (en in de hoofdmap, rest in submap)
-assets/flowercascade.css        # Flower Cascade-vormgeving (altijd licht, systeemlettertypen)
+assets/flowercascade.css        # Flower Cascade-vormgeving (altijd donker, systeemlettertypen)
 assets/img/flowercascade/       # Flower Cascade-icoon (uit de app-repo, beta) en per taal (en, nl, de, fr, es, it) hero, mobile, campaign, daily, worlds (webp) en social.jpg (1200×630)
 assets/site.css                 # gedeelde responsieve vormgeving
 assets/colors-of-the-day.css    # Colors of the Day-vormgeving (eigen designsysteem)
