@@ -1,0 +1,55 @@
+/*
+ * Flower Cascade — page styles, loaded after site.css (body.flowercascade): the
+ * coming-soon page and the privacy policy, in six languages. Soft blossom
+ * colours, always light; system fonts, nothing is fetched from a third party.
+ * Placeholder look until the app's own brand and images are delivered.
+ */
+body.flowercascade {
+  --bg: #FFF3F6;
+  --surface: #FFFFFF;
+  --surface-2: #FBE0E8;
+  --surface-glass: rgba(255, 243, 246, 0.9);
+  --border-subtle: #3A243022;
+  --border: #8A5A6E;
+  --text: #3A2430;
+  --text-2: #624452;
+  --text-3: #624452;
+  --accent: #B53A6E;
+  --accent-bright: #B53A6E;
+  color-scheme: light;
+  background:
+    radial-gradient(48rem 30rem at 85% -10%, #FFD3E1AA, transparent 70%),
+    radial-gradient(40rem 28rem at -10% 55%, #FFE9C466, transparent 70%),
+    var(--bg);
+  color: var(--text);
+}
+body.flowercascade .fc-page { max-width: 46rem; padding-block: 2.5rem 4rem; }
+body.flowercascade .fc-page h1 { font-size: clamp(2.2rem, 7vw, 3.4rem); line-height: 1.08; margin: 0 0 .75rem; letter-spacing: -0.03em; }
+body.flowercascade .fc-page h2 { font-size: 1.25rem; margin: 2.25rem 0 .6rem; }
+body.flowercascade .fc-page p,
+body.flowercascade .fc-page li { color: var(--text-2); line-height: 1.65; }
+body.flowercascade .fc-page a { color: var(--accent); text-decoration: underline; }
+body.flowercascade .fc-eyebrow { color: var(--accent); font-size: .8125rem; font-weight: 700; letter-spacing: .09em; text-transform: uppercase; margin: 0 0 .5rem; }
+body.flowercascade .fc-lead { font-size: 1.2rem; color: var(--text); }
+body.flowercascade .fc-soon {
+  display: inline-block; margin: .5rem 0 1rem; padding: .55rem 1.1rem;
+  border: 1px solid var(--accent); border-radius: 999px;
+  background: var(--surface); color: var(--accent) !important; font-weight: 700;
+}
+body.flowercascade .fc-card {
+  background: var(--surface); border: 1px solid var(--border-subtle);
+  border-radius: 1.25rem; padding: .25rem 1.25rem 1rem; margin-top: 1.75rem;
+}
+body.flowercascade .fc-meta { font-size: .875rem; }
+body.flowercascade .fc-lang { display: flex; gap: .75rem; flex-wrap: wrap; }
+body.flowercascade .fc-lang a { color: var(--text-2); }
+body.flowercascade .fc-lang a[aria-current] { font-weight: 700; text-decoration: underline; color: var(--text); }
+
+body.flowercascade .fc-head { display: flex; gap: 1rem; align-items: center; margin-bottom: 1rem; }
+body.flowercascade .fc-head img { width: 5rem; height: 5rem; border-radius: 22.37%; box-shadow: 0 8px 28px #B53A6E33, 0 0 0 1px #3A24301A; }
+body.flowercascade .fc-head h1 { margin: 0; }
+body.flowercascade .fc-head .fc-eyebrow { margin: 0 0 .25rem; }
+body.flowercascade .fc-flowers { display: flex; gap: .5rem; margin: 1.25rem 0 .5rem; }
+body.flowercascade .fc-flowers img { width: 22%; max-width: 8rem; height: auto; }
+body.flowercascade .fc-list { padding-inline-start: 1.25rem; }
+body.flowercascade .fc-list li { margin: .4rem 0; }
