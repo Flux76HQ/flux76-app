@@ -30,5 +30,13 @@
   "facts_title": "Un joc zilnic de memorie a culorilor pentru iPhone.",
   "facts_text": "Colors of the Day este un joc zilnic de tip puzzle pentru iPhone, creat de Flux76. În fiecare zi, toți jucătorii primesc aceleași cinci culori. Fiecare culoare este afișată pe rând timp de 5, 4, 3, 2 și 1 secundă, după care jucătorul o recreează din memorie cu un selector de culori. Fiecare rundă aduce între 0 și 100 de puncte, cel mult 500 pe zi, iar un joc durează cam două minute. Puzzle-ul zilnic și partajarea sunt gratuite și nu există reclame. Aplicația este gratuită în App Store, pentru iPhone cu iOS 17 sau o versiune ulterioară.",
   "benefits_label": "Principiile jocului Colors of the Day",
-  "store_aria": "Descarcă Colors of the Day din App Store"
+  "store_aria": "Descarcă Colors of the Day din App Store",
+  "challenge_eyebrow": "O provocare",
+  "challenge_title": "Poți să-mi întreci punctajul?",
+  "challenge_lede": "În fiecare zi, toată lumea primește aceleași cinci culori. Joacă-le și compară.",
+  "challenge_lede_past": "Acest punctaj este dintr-o zi anterioară. Astăzi sunt cinci culori noi.",
+  "challenge_open": "Ai deja aplicația? Deschide provocarea",
+  "challenge_install": "Nu știi jocul? Instalează-l, apoi atinge din nou linkul din mesaj.",
+  "challenge_invalid": "Acest link de provocare este incomplet. Poți totuși să joci cele cinci culori de azi.",
+  "challenge_about": "Ce este Colors of the Day?"
 }

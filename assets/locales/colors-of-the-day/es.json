@@ -30,5 +30,13 @@
   "facts_title": "Un juego diario de memoria de colores para iPhone.",
   "facts_text": "Colors of the Day es un puzle diario para iPhone creado por Flux76. Cada día, todos los jugadores reciben los mismos cinco colores. Cada color se muestra durante 5, 4, 3, 2 y 1 segundos sucesivamente, y después el jugador lo recrea de memoria con un selector de color. Cada ronda da de 0 a 100 puntos, con un máximo de 500 al día, y una partida dura unos dos minutos. El puzle diario y compartir son gratis, y no hay anuncios. La app es gratuita en el App Store para iPhone con iOS 17 o posterior.",
   "benefits_label": "Principios de Colors of the Day",
-  "store_aria": "Descargar Colors of the Day en el App Store"
+  "store_aria": "Descargar Colors of the Day en el App Store",
+  "challenge_eyebrow": "Un reto",
+  "challenge_title": "¿Puedes superar mi puntuación?",
+  "challenge_lede": "Cada día, todo el mundo recibe los mismos cinco colores. Juégalos y compara.",
+  "challenge_lede_past": "Esta puntuación es de un día anterior. Hoy hay cinco colores nuevos.",
+  "challenge_open": "¿Ya tienes la app? Abrir el reto",
+  "challenge_install": "¿No conoces el juego? Instálalo y vuelve a tocar el enlace del mensaje.",
+  "challenge_invalid": "Este enlace de reto está incompleto. Aun así puedes jugar los cinco colores de hoy.",
+  "challenge_about": "¿Qué es Colors of the Day?"
 }

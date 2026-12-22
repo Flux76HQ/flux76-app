@@ -30,5 +30,13 @@
   "facts_title": "Dnevna igra pamćenja boja za iPhone.",
   "facts_text": "Colors of the Day je dnevna zagonetka za iPhone koju je izradio Flux76. Svaki dan svi igrači dobivaju istih pet boja. Svaka se boja redom prikazuje 5, 4, 3, 2 i 1 sekundu, nakon čega igrač tu boju iz sjećanja ponovno složi pomoću birača boja. Svaka runda donosi od 0 do 100 bodova, najviše 500 dnevno, a jedna igra traje oko dvije minute. Dnevna zagonetka i dijeljenje su besplatni, a oglasa nema. Aplikacija je besplatna u trgovini App Store, za iPhone sa sustavom iOS 17 ili novijim.",
   "benefits_label": "Načela igre Colors of the Day",
-  "store_aria": "Preuzmite Colors of the Day iz trgovine App Store"
+  "store_aria": "Preuzmite Colors of the Day iz trgovine App Store",
+  "challenge_eyebrow": "Izazov",
+  "challenge_title": "Možeš li nadmašiti moj rezultat?",
+  "challenge_lede": "Svaki dan svi dobivaju istih pet boja. Odigraj ih i usporedi.",
+  "challenge_lede_past": "Ovaj je rezultat od ranijeg dana. Danas je pet novih boja.",
+  "challenge_open": "Već imaš aplikaciju? Otvori izazov",
+  "challenge_install": "Ne znaš igru? Instaliraj je pa ponovno dodirni poveznicu u poruci.",
+  "challenge_invalid": "Ova poveznica izazova nije potpuna. Ipak možeš odigrati današnjih pet boja.",
+  "challenge_about": "Što je Colors of the Day?"
 }

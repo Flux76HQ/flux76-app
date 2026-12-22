@@ -30,5 +30,13 @@
   "facts_title": "Et dagligt farvehukommelsesspil til iPhone.",
   "facts_text": "Colors of the Day er et dagligt hjernespil til iPhone, lavet af Flux76. Hver dag får alle spillere de samme fem farver. Hver farve vises efter tur i 5, 4, 3, 2 og 1 sekund, hvorefter spilleren genskaber den fra hukommelsen med en farvevælger. Hver runde giver 0 til 100 point, højst 500 om dagen, og et spil tager omkring to minutter. Den daglige opgave og deling er gratis, og der er ingen reklamer. Appen er gratis i App Store til iPhone med iOS 17 eller nyere.",
   "benefits_label": "Principperne bag Colors of the Day",
-  "store_aria": "Hent Colors of the Day i App Store"
+  "store_aria": "Hent Colors of the Day i App Store",
+  "challenge_eyebrow": "En udfordring",
+  "challenge_title": "Kan du slå min score?",
+  "challenge_lede": "Alle får de samme fem farver hver dag. Spil dem, og sammenlign.",
+  "challenge_lede_past": "Den score er fra en tidligere dag. I dag er der fem nye farver.",
+  "challenge_open": "Har du allerede appen? Åbn udfordringen",
+  "challenge_install": "Ny i spillet? Installer det, og tryk så på linket i beskeden igen.",
+  "challenge_invalid": "Dette udfordringslink er ikke komplet. Du kan stadig spille dagens fem farver.",
+  "challenge_about": "Hvad er Colors of the Day?"
 }

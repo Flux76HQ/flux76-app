@@ -30,5 +30,13 @@
   "facts_title": "Un gioco quotidiano di memoria dei colori per iPhone.",
   "facts_text": "Colors of the Day è un rompicapo quotidiano per iPhone creato da Flux76. Ogni giorno tutti i giocatori ricevono gli stessi cinque colori. Ogni colore viene mostrato in sequenza per 5, 4, 3, 2 e 1 secondo, poi il giocatore lo ricrea a memoria con un selettore di colore. Ogni round vale da 0 a 100 punti, fino a 500 al giorno, e una partita dura circa due minuti. Il puzzle del giorno e la condivisione sono gratuiti e non ci sono pubblicità. L’app è gratuita sull’App Store per iPhone con iOS 17 o versioni successive.",
   "benefits_label": "I principi di Colors of the Day",
-  "store_aria": "Scarica Colors of the Day dall’App Store"
+  "store_aria": "Scarica Colors of the Day dall’App Store",
+  "challenge_eyebrow": "Una sfida",
+  "challenge_title": "Riesci a battere il mio punteggio?",
+  "challenge_lede": "Ogni giorno tutti ricevono gli stessi cinque colori. Giocali e confronta.",
+  "challenge_lede_past": "Questo punteggio è di un giorno precedente. Oggi ci sono cinque colori nuovi.",
+  "challenge_open": "Hai già l’app? Apri la sfida",
+  "challenge_install": "Non conosci il gioco? Installalo, poi tocca di nuovo il link nel messaggio.",
+  "challenge_invalid": "Questo link di sfida è incompleto. Puoi comunque giocare i cinque colori di oggi.",
+  "challenge_about": "Che cos’è Colors of the Day?"
 }

@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Can you beat my score? — Colors of the Day | Flux76</title>
+  <meta name="description" content="A challenge from Colors of the Day. Everyone gets the same five colours; recreate them from memory and compare.">
+  <!-- One page for every shared score, so there is nothing for a search engine to index. -->
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#F3F1EC" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0E0E10" media="(prefers-color-scheme: dark)">
+  <meta property="og:title" content="Can you beat my score? — Colors of the Day">
+  <meta property="og:description" content="Everyone gets the same five colours. Recreate them from memory.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Flux76 Apps">
+  <meta property="og:image" content="https://flux76.app/assets/img/colors-of-the-day/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="/assets/fonts/manrope/manrope-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/site.css">
+  <link rel="stylesheet" href="/assets/colors-of-the-day.css">
+  <script>
+    (() => {
+      const theme = localStorage.getItem("flux76-theme");
+      if (theme === "light" || theme === "dark") {
+        document.documentElement.dataset.theme = theme;
+      }
+    })();
+  </script>
+</head>
+<body class="cotd" data-page="colors-of-the-day-challenge">
+  <header class="site-header">
+    <nav class="shell nav" aria-label="Primary">
+      <a class="brand" href="/" aria-label="Flux76 Apps">
+        <img class="logo-light" src="/assets/img/flux76-lockup-light.svg" alt="Flux76" width="1360" height="360">
+        <img class="logo-dark" src="/assets/img/flux76-lockup-dark.svg" alt="Flux76" width="1360" height="360">
+        <img class="logo-mark" src="/assets/img/flux76-mark.svg" alt="Flux76" width="360" height="360">
+      </a>
+      <div class="nav-actions">
+        <a class="back-link" href="/">Apps</a>
+        <select class="control language-select" aria-label="Language">
+          <option value="en">English</option>
+          <option value="cs">Čeština</option>
+          <option value="da">Dansk</option>
+          <option value="de">Deutsch</option>
+          <option value="el">Ελληνικά</option>
+          <option value="es">Español</option>
+          <option value="fi">Suomi</option>
+          <option value="fr">Français</option>
+          <option value="hr">Hrvatski</option>
+          <option value="hu">Magyar</option>
+          <option value="it">Italiano</option>
+          <option value="ja">日本語</option>
+          <option value="ko">한국어</option>
+          <option value="nl">Nederlands</option>
+          <option value="no">Norsk</option>
+          <option value="pl">Polski</option>
+          <option value="pt">Português (Portugal)</option>
+          <option value="pt-BR">Português (Brasil)</option>
+          <option value="ro">Română</option>
+          <option value="ru">Русский</option>
+          <option value="sk">Slovenčina</option>
+          <option value="sl">Slovenščina</option>
+          <option value="sv">Svenska</option>
+          <option value="tr">Türkçe</option>
+          <option value="uk">Українська</option>
+          <option value="zh">中文</option>
+        </select>
+        <select class="control theme-select" aria-label="Appearance">
+          <option value="system">System</option>
+          <option value="light">Light</option>
+          <option value="dark">Dark</option>
+        </select>
+      </div>
+    </nav>
+  </header>
+
+  <main class="shell cotd-challenge">
+    <div class="cotd-challenge-app">
+      <img class="app-icon" src="/assets/img/colors-of-the-day/icon.png" alt="" width="512" height="512">
+      <p>Colors of the Day</p>
+    </div>
+
+    <!-- assets/challenge.js shows what fits the link: a score to beat, an earlier day, or a broken link. -->
+    <div data-challenge="score" hidden>
+      <p class="eyebrow" data-i18n="challenge_eyebrow">A challenge</p>
+      <h1 data-i18n="challenge_title">Can you beat my score?</h1>
+
+      <div class="cotd-card" role="img" data-challenge-card>
+        <p class="cotd-card-number" aria-hidden="true" data-challenge-number></p>
+        <p class="cotd-card-total" aria-hidden="true" data-challenge-total></p>
+        <p class="cotd-card-of" aria-hidden="true">/ 500</p>
+        <div class="cotd-card-rounds" aria-hidden="true" data-challenge-rounds></div>
+        <img class="cotd-card-mark" src="/assets/img/colors-of-the-day/mark-dark-small.webp" alt="" width="120" height="120">
+      </div>
+
+      <p class="cotd-challenge-lede" data-challenge-when="open" data-i18n="challenge_lede">Everyone gets the same five colours each day. Play them and compare.</p>
+      <p class="cotd-challenge-lede" data-challenge-when="past" data-i18n="challenge_lede_past" hidden>This score is from an earlier day. Today there are five new colours.</p>
+    </div>
+
+    <div data-challenge="invalid" hidden>
+      <h1 data-i18n="challenge_invalid">This challenge link is incomplete. You can still play today’s five colours.</h1>
+    </div>
+
+    <a class="store-link" href="https://apps.apple.com/app/colors-of-the-day/id6832338459" data-i18n-aria="store_aria" aria-label="Download Colors of the Day on the App Store">
+      <img class="store-badge" src="/assets/img/app-store-badge-en.svg" alt="" width="120" height="40">
+    </a>
+    <p class="cotd-challenge-platform" data-i18n="platform">For iPhone</p>
+
+    <div data-challenge-when="open" data-challenge-app>
+      <a class="cotd-challenge-open" data-challenge-open href="colorday://c" data-i18n="challenge_open">Already have the app? Open the challenge</a>
+      <p class="cotd-challenge-hint" data-i18n="challenge_install">New to the game? Install it, then tap the link in your message again.</p>
+    </div>
+
+    <p class="cotd-challenge-about"><a href="/colors-of-the-day/" data-i18n="challenge_about">What is Colors of the Day?</a></p>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <p>&copy; <span data-current-year></span> Flux76</p>
+      <div class="footer-links">
+        <a href="/colors-of-the-day/privacy/" data-privacy-link data-i18n="privacy_link">Privacy policy</a>
+        <a href="/">Apps</a>
+        <a href="https://flux76.com">Flux76.com</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/assets/site.js"></script>
+  <script src="/assets/challenge.js"></script>
+</body>
+</html>

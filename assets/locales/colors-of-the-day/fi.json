@@ -30,5 +30,13 @@
   "facts_title": "Päivittäinen värimuistipeli iPhonelle.",
   "facts_text": "Colors of the Day on Flux76:n tekemä päivittäinen pulmapeli iPhonelle. Joka päivä kaikki pelaajat saavat samat viisi väriä. Jokainen väri näytetään vuorollaan 5, 4, 3, 2 ja 1 sekunnin ajan, minkä jälkeen pelaaja luo sen uudelleen muistin varassa värinvalitsimella. Jokaisesta kierroksesta saa 0–100 pistettä, enintään 500 päivässä, ja peli kestää noin kaksi minuuttia. Päivän pulma ja jakaminen ovat ilmaisia, eikä sovelluksessa ole mainoksia. Sovellus on ilmainen App Storessa iPhonelle, jossa on iOS 17 tai uudempi.",
   "benefits_label": "Colors of the Dayn periaatteet",
-  "store_aria": "Lataa Colors of the Day App Storesta"
+  "store_aria": "Lataa Colors of the Day App Storesta",
+  "challenge_eyebrow": "Haaste",
+  "challenge_title": "Pystytkö päihittämään tulokseni?",
+  "challenge_lede": "Joka päivä kaikki saavat samat viisi väriä. Pelaa ne ja vertaa.",
+  "challenge_lede_past": "Tämä tulos on aiemmalta päivältä. Tänään on viisi uutta väriä.",
+  "challenge_open": "Onko sinulla jo sovellus? Avaa haaste",
+  "challenge_install": "Uusi pelissä? Asenna se ja napauta sitten viestin linkkiä uudelleen.",
+  "challenge_invalid": "Tämä haastelinkki on puutteellinen. Voit silti pelata päivän viisi väriä.",
+  "challenge_about": "Mikä Colors of the Day on?"
 }

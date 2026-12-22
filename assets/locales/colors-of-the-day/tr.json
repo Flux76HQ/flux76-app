@@ -30,5 +30,13 @@
   "facts_title": "iPhone için günlük bir renk hafızası oyunu.",
   "facts_text": "Colors of the Day, Flux76 tarafından geliştirilen, iPhone için günlük bir bulmaca oyunudur. Her gün tüm oyuncular aynı beş rengi alır. Her renk sırayla 5, 4, 3, 2 ve 1 saniye gösterilir; ardından oyuncu rengi bir renk seçiciyle hafızasından yeniden oluşturur. Her tur 0 ile 100 arasında puan kazandırır, günde en fazla 500 puan; bir oyun yaklaşık iki dakika sürer. Günlük bulmaca ve paylaşım ücretsizdir, reklam yoktur. Uygulama, iOS 17 veya sonraki sürümlere sahip iPhone için App Store’da ücretsizdir.",
   "benefits_label": "Colors of the Day ilkeleri",
-  "store_aria": "Colors of the Day’i App Store’dan indirin"
+  "store_aria": "Colors of the Day’i App Store’dan indirin",
+  "challenge_eyebrow": "Bir meydan okuma",
+  "challenge_title": "Skorumu geçebilir misin?",
+  "challenge_lede": "Her gün herkes aynı beş rengi alır. Oyna ve karşılaştır.",
+  "challenge_lede_past": "Bu skor önceki bir günden. Bugün beş yeni renk var.",
+  "challenge_open": "Uygulama zaten sende mi? Meydan okumayı aç",
+  "challenge_install": "Oyunu bilmiyor musun? Uygulamayı yükle, sonra mesajdaki bağlantıya tekrar dokun.",
+  "challenge_invalid": "Bu meydan okuma bağlantısı eksik. Yine de bugünün beş rengini oynayabilirsin.",
+  "challenge_about": "Colors of the Day nedir?"
 }

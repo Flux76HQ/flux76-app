@@ -135,3 +135,19 @@ Colors of the Day staat sinds 22 november 2026 gratis in de App Store: <https://
   de homepagekaart toont "iPhone · Gratis" (`home_platform`).
 - De structured data (`MobileApplication`) heeft versie, minimale iOS-versie, prijs en de
   App Store-link. Werk `softwareVersion`, `dateModified` en `llms.txt` bij bij een nieuwe versie.
+
+### Uitdaging-links (`/colors-of-the-day/c/`)
+
+Een gedeelde score uit de app linkt naar `https://flux76.app/colors-of-the-day/c/?d=<dag>&s=<a>-<b>-<c>-<d>-<e>`.
+
+- De pagina (`colors-of-the-day/c/index.html` met `assets/challenge.js`) leest alleen de link: het dagnummer
+  (dag 0 is 30 november 2026, puzzelnummer = dag + 20) en de vijf rondescores. Ze toont de score, de App Store-knop,
+  en voor de dag van vandaag een knop die de app opent (`colorday://`). Er wordt niets verstuurd of bewaard.
+  De regels voor een geldige link zijn die van de app (`Challenge.swift`).
+- `.well-known/apple-app-site-association` zorgt dat iOS zulke links direct in de app opent. Let op:
+  `actions/upload-pages-artifact@v3` neemt deze map mee; **v4 laat mappen met een punt weg**. Zet bij een upgrade
+  naar v5 `include-hidden-files: true`, anders verdwijnt het bestand zonder foutmelding.
+- Controle na het live zetten: `https://flux76.app/.well-known/apple-app-site-association` geeft het bestand, en
+  `https://app-site-association.cdn-apple.com/a/v1/flux76.app` (Apple's cache, kan even duren) ook.
+- De app moet daarna nog worden ingesteld (`AppInfo.challengeLinkBase` en de capability *Associated Domains*),
+  zie de README van `ios_color-of-the-day`. Zet dat pas live nadat deze pagina live is.
