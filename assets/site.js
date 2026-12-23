@@ -6,7 +6,8 @@ const LANGUAGES = [
 // Languages a page offers beyond the site-wide ones. Colors of the Day also
 // has the languages of its App Store listing ("pt" stays European Portuguese).
 const EXTRA_LANGUAGES = {
-  "colors-of-the-day": ["hr", "pt-BR", "ro", "ru", "sk", "sl"]
+  "colors-of-the-day": ["hr", "pt-BR", "ro", "ru", "sk", "sl"],
+  "colors-of-the-day-challenge": ["hr", "pt-BR", "ro", "ru", "sk", "sl"]
 };
 
 // Browser languages that map onto a site language.
@@ -194,7 +195,8 @@ const PAGE_LOCALES = {
   home: ["discvault", "colors", "pwas"],
   pwas: ["pwas"],
   discvault: ["discvault"],
-  "colors-of-the-day": ["colors"]
+  "colors-of-the-day": ["colors"],
+  "colors-of-the-day-challenge": ["colors"]
 };
 
 async function loadLocales(language) {
@@ -271,7 +273,7 @@ function pageCopy(language, locales) {
     return locales.pwas;
   }
 
-  if (pageName === "colors-of-the-day") {
+  if (pageName === "colors-of-the-day" || pageName === "colors-of-the-day-challenge") {
     return locales.colors;
   }
 

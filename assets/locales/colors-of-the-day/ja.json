@@ -30,5 +30,13 @@
   "facts_title": "iPhone向けの毎日の色の記憶ゲーム。",
   "facts_text": "Colors of the Day は、Flux76 が開発した iPhone 向けの毎日のパズルゲームです。毎日、すべてのプレイヤーに同じ5つの色が出題されます。それぞれの色は順に5秒、4秒、3秒、2秒、1秒表示され、その後プレイヤーはカラーピッカーを使って記憶を頼りに色を再現します。1ラウンドの得点は0〜100点、1日の最高は500点で、1回のプレイは約2分です。毎日のパズルとシェアは無料で、広告はありません。アプリはApp Storeで無料で配信中です（iOS 17以降のiPhoneに対応）。",
   "benefits_label": "Colors of the Day の考え方",
-  "store_aria": "App StoreでColors of the Dayをダウンロード"
+  "store_aria": "App StoreでColors of the Dayをダウンロード",
+  "challenge_eyebrow": "挑戦状",
+  "challenge_title": "私のスコアに勝てますか？",
+  "challenge_lede": "毎日、すべてのプレイヤーに同じ5つの色が出題されます。プレイして比べてみましょう。",
+  "challenge_lede_past": "これは以前の日のスコアです。今日は新しい5色が出題されています。",
+  "challenge_open": "アプリをお持ちですか？挑戦を開く",
+  "challenge_install": "はじめての方は、インストールしてからメッセージのリンクをもう一度タップしてください。",
+  "challenge_invalid": "この挑戦リンクは不完全です。今日の5色はプレイできます。",
+  "challenge_about": "Colors of the Day とは？"
 }

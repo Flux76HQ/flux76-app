@@ -30,5 +30,13 @@
   "facts_title": "Denná hra na pamäť farieb pre iPhone.",
   "facts_text": "Colors of the Day je denný hlavolam pre iPhone od Flux76. Každý deň dostanú všetci hráči rovnakých päť farieb. Každá farba sa postupne zobrazí na 5, 4, 3, 2 a 1 sekundu a hráč ju potom spamäti vytvorí znova pomocou výberu farieb. Každé kolo prinesie 0 až 100 bodov, najviac 500 za deň, a jedna hra trvá približne dve minúty. Denný hlavolam aj zdieľanie sú zadarmo a nie sú tu žiadne reklamy. Aplikácia je zadarmo v App Store pre iPhone so systémom iOS 17 alebo novším.",
   "benefits_label": "Princípy Colors of the Day",
-  "store_aria": "Stiahnuť Colors of the Day z App Store"
+  "store_aria": "Stiahnuť Colors of the Day z App Store",
+  "challenge_eyebrow": "Výzva",
+  "challenge_title": "Prekonáš moje skóre?",
+  "challenge_lede": "Každý deň dostanú všetci rovnakých päť farieb. Zahraj si ich a porovnaj.",
+  "challenge_lede_past": "Toto skóre je z niektorého predošlého dňa. Dnes je tu päť nových farieb.",
+  "challenge_open": "Už máš aplikáciu? Otvor výzvu",
+  "challenge_install": "Hru ešte nepoznáš? Nainštaluj ju a potom znova ťukni na odkaz v správe.",
+  "challenge_invalid": "Tento odkaz na výzvu nie je úplný. Dnešných päť farieb si však zahrať môžeš.",
+  "challenge_about": "Čo je Colors of the Day?"
 }

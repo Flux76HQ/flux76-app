@@ -30,5 +30,13 @@
   "facts_title": "Dnevna igra barvnega spomina za iPhone.",
   "facts_text": "Colors of the Day je dnevna uganka za iPhone, ki jo je ustvaril Flux76. Vsak dan vsi igralci dobijo istih pet barv. Vsaka barva je po vrsti prikazana 5, 4, 3, 2 in 1 sekundo, nato jo igralec iz spomina ponovno ustvari z izbirnikom barv. Vsaka runda prinese od 0 do 100 točk, največ 500 na dan, igra pa traja približno dve minuti. Dnevna uganka in deljenje sta brezplačna, oglasov pa ni. Aplikacija je brezplačna v trgovini App Store, za iPhone s sistemom iOS 17 ali novejšim.",
   "benefits_label": "Načela igre Colors of the Day",
-  "store_aria": "Prenesite Colors of the Day iz trgovine App Store"
+  "store_aria": "Prenesite Colors of the Day iz trgovine App Store",
+  "challenge_eyebrow": "Izziv",
+  "challenge_title": "Ali lahko premagaš moj rezultat?",
+  "challenge_lede": "Vsak dan vsi dobijo istih pet barv. Odigraj jih in primerjaj.",
+  "challenge_lede_past": "Ta rezultat je z enega prejšnjih dni. Danes je pet novih barv.",
+  "challenge_open": "Aplikacijo že imaš? Odpri izziv",
+  "challenge_install": "Igre še ne poznaš? Namesti jo, nato znova tapni povezavo v sporočilu.",
+  "challenge_invalid": "Ta povezava do izziva ni popolna. Današnjih pet barv lahko vseeno odigraš.",
+  "challenge_about": "Kaj je Colors of the Day?"
 }

@@ -30,5 +30,13 @@
   "facts_title": "Codzienna gra pamięciowa z kolorami na iPhone’a.",
   "facts_text": "Colors of the Day to codzienna łamigłówka na iPhone’a stworzona przez Flux76. Każdego dnia wszyscy gracze dostają te same pięć kolorów. Każdy kolor jest pokazywany kolejno przez 5, 4, 3, 2 i 1 sekundę, a następnie gracz odtwarza go z pamięci za pomocą próbnika kolorów. Każda runda daje od 0 do 100 punktów, maksymalnie 500 dziennie, a jedna gra trwa około dwóch minut. Codzienna zagadka i udostępnianie są bezpłatne, a reklam nie ma. Aplikacja jest bezpłatna w App Store na iPhone’a z systemem iOS 17 lub nowszym.",
   "benefits_label": "Zasady Colors of the Day",
-  "store_aria": "Pobierz Colors of the Day z App Store"
+  "store_aria": "Pobierz Colors of the Day z App Store",
+  "challenge_eyebrow": "Wyzwanie",
+  "challenge_title": "Pobijesz mój wynik?",
+  "challenge_lede": "Każdego dnia wszyscy dostają te same pięć kolorów. Zagraj i porównaj.",
+  "challenge_lede_past": "Ten wynik jest z wcześniejszego dnia. Dziś czeka pięć nowych kolorów.",
+  "challenge_open": "Masz już aplikację? Otwórz wyzwanie",
+  "challenge_install": "Nie znasz jeszcze gry? Zainstaluj ją, a potem ponownie stuknij link w wiadomości.",
+  "challenge_invalid": "Ten link do wyzwania jest niepełny. Dzisiejsze pięć kolorów możesz mimo to zagrać.",
+  "challenge_about": "Czym jest Colors of the Day?"
 }

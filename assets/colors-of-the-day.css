@@ -743,3 +743,94 @@ body.cotd .benefit h3 {
     font-size: 0.95rem;
   }
 }
+
+/* ---------- Challenge page (/colors-of-the-day/c/) ---------- */
+
+.cotd-challenge {
+  max-width: 420px;
+  padding: 40px 0 72px;
+  text-align: center;
+}
+
+.cotd-challenge [hidden] {
+  display: none;
+}
+
+.cotd-challenge-app {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 32px;
+}
+
+.cotd-challenge-app .app-icon {
+  width: 44px;
+  height: 44px;
+}
+
+.cotd-challenge-app p {
+  margin: 0;
+  font-weight: 800;
+}
+
+body.cotd .cotd-challenge h1 {
+  max-width: none;
+  margin: 0 0 28px;
+  font-size: clamp(2rem, 8vw, 2.75rem);
+  text-wrap: balance;
+}
+
+.cotd-challenge .cotd-card {
+  border-radius: var(--radius-card);
+  overflow: hidden;
+}
+
+/* A round's score as a ring, neutral like the rest: the colours stay a surprise. */
+.cotd-challenge-ring {
+  width: 100%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: conic-gradient(var(--cotd-share-ink) calc(var(--score) * 1%), var(--cotd-band-hairline) 0);
+  -webkit-mask: radial-gradient(closest-side, transparent 72%, #000 74%);
+  mask: radial-gradient(closest-side, transparent 72%, #000 74%);
+}
+
+.cotd-challenge-lede {
+  margin: 24px 0 0;
+  color: var(--cotd-ink-muted);
+}
+
+.cotd-challenge .store-link {
+  margin-top: 28px;
+}
+
+.cotd-challenge-platform,
+.cotd-challenge-hint {
+  margin: 10px 0 0;
+  color: var(--cotd-ink-muted);
+  font-size: 0.875rem;
+}
+
+.cotd-challenge-open {
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 24px;
+  padding: 8px 22px;
+  border: 1px solid var(--cotd-hairline);
+  border-radius: 999px;
+  color: var(--cotd-ink);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.cotd-challenge-about {
+  margin: 32px 0 0;
+  font-size: 0.875rem;
+}
+
+.cotd-challenge-about a {
+  color: var(--cotd-ink-muted);
+}

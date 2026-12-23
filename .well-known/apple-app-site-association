@@ -1,0 +1,13 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["QJL4M2TMLM.app.flux76.colorday"],
+        "components": [
+          { "/": "/colors-of-the-day/c/*", "comment": "Colors of the Day challenge links" },
+          { "/": "/colors-of-the-day/c", "comment": "The same without the trailing slash" }
+        ]
+      }
+    ]
+  }
+}

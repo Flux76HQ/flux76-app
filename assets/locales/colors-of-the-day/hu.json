@@ -30,5 +30,13 @@
   "facts_title": "Napi színmemória-játék iPhone-ra.",
   "facts_text": "A Colors of the Day a Flux76 napi fejtörő játéka iPhone-ra. Minden nap minden játékos ugyanazt az öt színt kapja. Az egyes színek egymás után 5, 4, 3, 2 és 1 másodpercig láthatók, majd a játékos egy színválasztóval emlékezetből újraalkotja őket. Minden kör 0–100 pontot ér, naponta legfeljebb 500-at, és egy játék körülbelül két percig tart. A napi rejtvény és a megosztás ingyenes, hirdetések nincsenek. Az app ingyenes az App Store-ban, iOS 17 vagy újabb rendszerű iPhone-ra.",
   "benefits_label": "A Colors of the Day alapelvei",
-  "store_aria": "Colors of the Day letöltése az App Store-ból"
+  "store_aria": "Colors of the Day letöltése az App Store-ból",
+  "challenge_eyebrow": "Kihívás",
+  "challenge_title": "Meg tudod verni a pontszámomat?",
+  "challenge_lede": "Minden nap mindenki ugyanazt az öt színt kapja. Játszd le, és hasonlítsd össze.",
+  "challenge_lede_past": "Ez a pontszám egy korábbi napról való. Ma öt új szín van.",
+  "challenge_open": "Már megvan az app? Nyisd meg a kihívást",
+  "challenge_install": "Új vagy a játékban? Telepítsd, majd koppints újra az üzenetben lévő linkre.",
+  "challenge_invalid": "Ez a kihíváslink hiányos. A mai öt színt ettől még lejátszhatod.",
+  "challenge_about": "Mi az a Colors of the Day?"
 }
