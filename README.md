@@ -35,6 +35,9 @@ coreborn/privacy/               # Coreborn-privacybeleid (Engels; nl/ is de Nede
 flowercascade/                  # Flower Cascade: binnenkort-pagina en privacybeleid, elk in en, nl, de, fr, es, it (en in de hoofdmap, rest in submap)
 assets/flowercascade.css        # Flower Cascade-vormgeving (altijd donker, systeemlettertypen)
 assets/img/flowercascade/       # Flower Cascade-icoon (uit de app-repo, beta) en per taal (en, nl, de, fr, es, it) hero, mobile, campaign, daily, worlds (webp) en social.jpg (1200×630)
+shoviqclassic/                  # Shoviq Classic: binnenkort- en hulppagina en privacybeleid (Engels; nl/ is de Nederlandse versie)
+assets/shoviqclassic.css        # Shoviq Classic-vormgeving (altijd licht, systeemlettertypen)
+assets/img/shoviqclassic/       # Shoviq Classic-icoon en spelbeeld (hero.jpg)
 zeroalibi/                      # Zero Alibi: binnenkort-pagina in en (hoofdmap), nl, de, fr
 assets/zeroalibi.css, .js       # Zero Alibi-vormgeving (altijd donker), binnenkomende berichten en voicemailspeler
 assets/img/zeroalibi/           # Zero Alibi-logo, icoon, zaakbeelden (webp) en per taal share-<taal>.jpg (deelafbeelding, 1200×630); mensen zijn AI-beelden
