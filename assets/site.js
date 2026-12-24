@@ -172,6 +172,31 @@ const SITE_COPY = {
   }
 };
 
+// Homepage card for Zero Alibi. Its page exists in the languages listed in ZERO_ALIBI_PAGES.
+const ZERO_ALIBI_CARD = {
+  en: ["iPhone and iPad · Coming soon", "A detective game. Search a phone that isn’t yours and find out who is lying."],
+  cs: ["iPhone a iPad · Již brzy", "Detektivní hra. Prohledejte cizí telefon a zjistěte, kdo lže."],
+  da: ["iPhone og iPad · Kommer snart", "Et detektivspil. Gennemsøg en telefon, der ikke er din, og find ud af, hvem der lyver."],
+  de: ["iPhone und iPad · Demnächst", "Ein Detektivspiel. Durchsuche ein fremdes Handy und finde heraus, wer lügt."],
+  el: ["iPhone και iPad · Σύντομα", "Ένα παιχνίδι μυστηρίου. Ψάξε ένα τηλέφωνο που δεν είναι δικό σου και βρες ποιος λέει ψέματα."],
+  es: ["iPhone y iPad · Próximamente", "Un juego de detectives. Registra un teléfono que no es tuyo y descubre quién miente."],
+  fi: ["iPhone ja iPad · Tulossa pian", "Salapoliisipeli. Tutki puhelinta, joka ei ole sinun, ja selvitä, kuka valehtelee."],
+  fr: ["iPhone et iPad · Bientôt", "Un jeu d’enquête. Fouillez un téléphone qui n’est pas le vôtre et découvrez qui ment."],
+  hu: ["iPhone és iPad · Hamarosan", "Nyomozós játék. Kutass át egy idegen telefont, és derítsd ki, ki hazudik."],
+  it: ["iPhone e iPad · Prossimamente", "Un gioco investigativo. Fruga in un telefono che non è tuo e scopri chi mente."],
+  ja: ["iPhone・iPad · 近日公開", "推理ゲーム。他人のスマートフォンを調べ、嘘をついているのは誰かを突き止めましょう。"],
+  ko: ["iPhone 및 iPad · 출시 예정", "추리 게임입니다. 다른 사람의 휴대폰을 살펴보고 누가 거짓말을 하는지 밝혀내세요."],
+  nl: ["iPhone en iPad · Binnenkort", "Een detectivegame. Doorzoek een telefoon die niet van jou is en ontdek wie er liegt."],
+  no: ["iPhone og iPad · Kommer snart", "Et detektivspill. Gjennomsøk en telefon som ikke er din, og finn ut hvem som lyver."],
+  pl: ["iPhone i iPad · Wkrótce", "Gra detektywistyczna. Przeszukaj cudzy telefon i odkryj, kto kłamie."],
+  pt: ["iPhone e iPad · Em breve", "Um jogo de detetives. Investigue um telemóvel que não é seu e descubra quem está a mentir."],
+  sv: ["iPhone och iPad · Kommer snart", "Ett detektivspel. Sök igenom en telefon som inte är din och ta reda på vem som ljuger."],
+  tr: ["iPhone ve iPad · Yakında", "Bir dedektiflik oyunu. Sana ait olmayan bir telefonu incele ve kimin yalan söylediğini bul."],
+  uk: ["iPhone та iPad · Незабаром", "Детективна гра. Обшукайте чужий телефон і з’ясуйте, хто бреше."],
+  zh: ["iPhone 和 iPad · 即将推出", "一款侦探游戏。搜查一部不属于你的手机，找出谁在说谎。"]
+};
+const ZERO_ALIBI_PAGES = { nl: "/zeroalibi/nl/", de: "/zeroalibi/de/", fr: "/zeroalibi/fr/" };
+
 // Pages that offer only some languages (the web-apps copy exists in English and Dutch).
 const ONLY_LANGUAGES = {
   pwas: ["en", "nl"]
@@ -259,6 +284,8 @@ function pageCopy(language, locales) {
       app_description: locale.routes.ios.body,
       cotd_platform: locales.colors.home_platform,
       cotd_description: locales.colors.home_description,
+      zeroalibi_platform: ZERO_ALIBI_CARD[language][0],
+      zeroalibi_description: ZERO_ALIBI_CARD[language][1],
       coming_note: site.coming,
       pwa_home_title: locales.pwas.home_title,
       pwa_home_more: locales.pwas.home_more,
@@ -354,6 +381,9 @@ async function applyLanguage(language) {
       : "/colors-of-the-day/privacy/";
   });
 
+  document.querySelectorAll("[data-zeroalibi-link]").forEach((link) => {
+    link.href = ZERO_ALIBI_PAGES[activeLanguage] || "/zeroalibi/";
+  });
 }
 
 function reportLanguageError(error) {
