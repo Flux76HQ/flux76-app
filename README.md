@@ -35,6 +35,11 @@ coreborn/privacy/               # Coreborn-privacybeleid (Engels; nl/ is de Nede
 flowercascade/                  # Flower Cascade: binnenkort-pagina en privacybeleid, elk in en, nl, de, fr, es, it (en in de hoofdmap, rest in submap)
 assets/flowercascade.css        # Flower Cascade-vormgeving (altijd donker, systeemlettertypen)
 assets/img/flowercascade/       # Flower Cascade-icoon (uit de app-repo, beta) en per taal (en, nl, de, fr, es, it) hero, mobile, campaign, daily, worlds (webp) en social.jpg (1200×630)
+zeroalibi/                      # Zero Alibi: binnenkort-pagina in en (hoofdmap), nl, de, fr
+assets/zeroalibi.css, .js       # Zero Alibi-vormgeving (altijd donker), binnenkomende berichten en voicemailspeler
+assets/img/zeroalibi/           # Zero Alibi-logo, icoon, zaakbeelden (webp) en per taal share-<taal>.jpg (deelafbeelding, 1200×630); mensen zijn AI-beelden
+assets/media/zeroalibi/         # teaser (Nederlands) en voicemail uit de game
+assets/fonts/caprasimo/         # Caprasimo (SIL OFL), zelf gehost voor Zero Alibi
 assets/site.css                 # gedeelde responsieve vormgeving
 assets/colors-of-the-day.css    # Colors of the Day-vormgeving (eigen designsysteem)
 assets/coreborn.css             # Coreborn-vormgeving (altijd donker, systeemlettertypen)

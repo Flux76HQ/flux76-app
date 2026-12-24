@@ -1,0 +1,170 @@
+/*
+ * Zero Alibi — page styles, loaded after site.css (body.zeroalibi): the coming-soon
+ * page in four languages. Colours and headline face come from the game itself: wine
+ * dark, lobster red, manila paper and the yellow of the desk lamp; always dark.
+ * Caprasimo (SIL OFL) is self-hosted, nothing is fetched from a third party.
+ * The shared site variables are mapped onto this palette so the header and footer follow.
+ */
+@font-face {
+  font-family: Caprasimo;
+  src: url("/assets/fonts/caprasimo/caprasimo-latin.woff2") format("woff2");
+  font-display: swap;
+}
+body.zeroalibi {
+  --za-night: #17070C;
+  --za-wine: #2A0F19;
+  --za-yellow: #FFCF33;
+  --za-red: #CC2130;
+  --za-paper: #F6E3BC;
+  --za-ink: #290D17;
+  --za-display: Caprasimo, Georgia, serif;
+
+  --bg: var(--za-night);
+  --surface: var(--za-wine);
+  --surface-2: #3B1624;
+  --surface-glass: rgba(23, 7, 12, 0.88);
+  --border-subtle: #FFFFFF1F;
+  --border: #B79AA3;
+  --text: #FFF7ED;
+  --text-2: #DCC8CB;
+  --text-3: #B79AA3;
+  --accent: var(--za-yellow);
+  --accent-bright: var(--za-yellow);
+  --on-accent: var(--za-ink);
+  color-scheme: dark;
+  background: var(--za-night);
+  color: var(--text);
+}
+body.zeroalibi h1,
+body.zeroalibi h2,
+body.zeroalibi h3 { font-family: var(--za-display); font-weight: 400; letter-spacing: 0; text-wrap: balance; }
+body.zeroalibi h2 { font-size: clamp(2rem, 4.6vw, 3.1rem); margin-bottom: 1rem; }
+body.zeroalibi main p { text-wrap: pretty; }
+body.zeroalibi main a:not(.za-button) { color: var(--accent); }
+.za-lang { display: flex; }
+.za-lang a { display: inline-grid; place-items: center; min-width: 44px; min-height: 44px; color: var(--text-2); font-size: .925rem; font-weight: 600; text-decoration: none; }
+.za-lang a:hover { color: var(--text); }
+.za-lang a[aria-current] { color: var(--za-yellow); text-decoration: underline; text-underline-offset: 5px; }
+
+/* Hero: the office at night, with the phone on the desk that keeps receiving messages. */
+.za-hero { position: relative; isolation: isolate; overflow: hidden; }
+.za-hero::before {
+  content: ""; position: absolute; inset: 0; z-index: -1;
+  background:
+    linear-gradient(to bottom, #17070C33 0%, #17070C66 55%, var(--za-night) 100%),
+    linear-gradient(to right, #17070CE0 0%, #17070C99 45%, #17070C4D 100%),
+    url("/assets/img/zeroalibi/office.webp") 50% 40% / cover;
+}
+.za-hero-grid {
+  display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 21rem);
+  gap: clamp(2.5rem, 7vw, 6rem); align-items: center;
+  padding-block: clamp(2.5rem, 5vw, 4.5rem) clamp(3.5rem, 7vw, 6rem);
+}
+.za-logo { width: min(100%, 23rem); height: auto; margin-bottom: 2.25rem; }
+body.zeroalibi .za-hero h1 { max-width: 12ch; margin-bottom: 1.4rem; font-size: clamp(2.7rem, 6.4vw, 4.9rem); line-height: 1.02; }
+.za-hero h1 em { display: block; font-style: normal; color: var(--za-yellow); }
+.za-lead { max-width: 34rem; font-size: clamp(1.1rem, 1.8vw, 1.25rem); color: var(--text); }
+.za-status { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 1.4rem; margin-top: 2rem; }
+.za-status p { margin: 0; color: var(--text-2); max-width: 19rem; line-height: 1.45; }
+.za-stamp {
+  display: inline-block; padding: .3rem .85rem .4rem; border-radius: 4px;
+  background: var(--za-red); color: #FFF; font-family: var(--za-display); font-size: 1.3rem; line-height: 1.2;
+  transform: rotate(-3deg);
+}
+.za-button {
+  display: inline-flex; align-items: center; min-height: 48px; margin-top: 2rem; padding: 0 1.35rem;
+  border-radius: 10px; background: var(--za-yellow); color: var(--za-ink); font-weight: 700; text-decoration: none;
+}
+.za-button:hover { background: #FFDD6B; }
+
+.za-phone {
+  position: relative; overflow: hidden; width: 100%; max-width: 19.5rem; aspect-ratio: 9 / 18.6; justify-self: center;
+  border-radius: 2.9rem; color: #FFF; text-align: center;
+  background: linear-gradient(#17070C99, #17070C80), url("/assets/img/zeroalibi/wallpaper.webp") center / cover;
+  box-shadow: 0 0 0 2px #7A6268, 0 0 0 11px #0C0405, 0 36px 80px #000C;
+}
+.za-phone-date { margin: 2.6rem 0 0; font-size: .95rem; font-weight: 600; }
+.za-phone-time { margin: 0; font-size: 4.4rem; font-weight: 700; line-height: 1.1; letter-spacing: -.02em; font-variant-numeric: tabular-nums; }
+.za-notes { list-style: none; margin: 1.1rem 0 0; padding: 0 .6rem; display: grid; gap: .45rem; text-align: left; }
+.za-notes li {
+  display: grid; grid-template-columns: 2.1rem 1fr auto; column-gap: .6rem; align-items: center;
+  padding: .5rem .7rem; border-radius: 1.05rem; background: #FFF7EDEE; color: var(--za-ink); font-size: .84rem; line-height: 1.28;
+}
+.za-notes img { grid-row: span 2; width: 2.1rem; height: 2.1rem; border-radius: 50%; }
+.za-notes time { color: #704F5C; font-size: .75rem; }
+.za-notes span { grid-column: 2 / -1; }
+.za-notes li[hidden] { display: none; }
+.za-notes li.is-new { animation: za-drop .45s cubic-bezier(.3, 1.25, .45, 1); }
+.za-phone.is-buzzing { animation: za-buzz .08s 5 alternate; }
+@keyframes za-drop { from { opacity: 0; transform: translateY(-1.6rem) scale(.94); } }
+@keyframes za-buzz { from { translate: -1.5px 0; } to { translate: 1.5px 0; } }
+
+.za-section { padding-block: clamp(3.5rem, 8vw, 6.5rem); }
+.za-intro { max-width: 40rem; color: var(--text-2); font-size: 1.1rem; margin-bottom: 0; }
+
+/* Voicemail: a real recording from the game, with its words following along. */
+.za-voicemail { background: #0E0406; }
+.za-voicemail-grid { display: grid; grid-template-columns: minmax(0, .85fr) minmax(0, 1fr); align-items: stretch; }
+.za-voicemail-photo { min-height: 30rem; background: linear-gradient(to right, transparent 60%, #0E0406), url("/assets/img/zeroalibi/twan.webp") 38% 30% / cover; }
+.za-voicemail-copy { padding: clamp(3rem, 6vw, 5.5rem) max(20px, calc((100vw - var(--max-width)) / 2)) clamp(3rem, 6vw, 5.5rem) clamp(1.25rem, 4vw, 4rem); }
+.za-player { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 1rem; margin: 2rem 0 1.5rem; }
+.za-play { display: grid; place-items: center; width: 3.75rem; height: 3.75rem; padding: 0; border: 0; border-radius: 50%; background: var(--za-yellow); color: var(--za-ink); cursor: pointer; }
+.za-play:hover { background: #FFDD6B; }
+.za-play:focus-visible { outline: 3px solid var(--za-yellow); outline-offset: 3px; }
+.za-play svg { width: 1.6rem; height: 1.6rem; fill: currentColor; }
+.za-play .za-pause, .za-play[aria-pressed="true"] .za-start { display: none; }
+.za-play[aria-pressed="true"] .za-pause { display: block; }
+.za-wave { display: flex; align-items: center; gap: 2px; height: 3rem; min-width: 0; }
+.za-wave i { flex: 1; min-width: 1px; border-radius: 2px; background: #7E6169; }
+.za-wave i.is-played { background: var(--za-yellow); }
+.za-player output { color: var(--text-2); font-variant-numeric: tabular-nums; }
+.za-transcript { margin: 0; font-family: var(--za-display); font-size: clamp(1.35rem, 2.5vw, 1.8rem); line-height: 1.35; }
+.za-transcript span { transition: color .2s; }
+.is-playing .za-transcript span { color: #8D727A; }
+.is-playing .za-transcript span.is-spoken { color: var(--text); }
+.za-caption { margin: 1rem 0 0; color: var(--text-3); font-size: .95rem; }
+
+/* How it plays, next to the teaser. */
+.za-play-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 20rem); gap: clamp(2.5rem, 8vw, 7rem); align-items: center; }
+.za-steps { margin: 2rem 0 0; }
+.za-steps dt { font-family: var(--za-display); font-size: 1.45rem; line-height: 1.2; color: var(--za-yellow); }
+.za-steps dd { margin: .3rem 0 1.6rem; max-width: 34rem; color: var(--text-2); }
+.za-teaser { margin: 0; scroll-margin-top: 6rem; }
+.za-teaser video { display: block; width: 100%; height: auto; aspect-ratio: 9 / 16; border-radius: 1.25rem; background: #000; }
+
+/* Cases: manila folders in a drawer, each with its own tab colour. */
+.za-cases { background: linear-gradient(#5E1720, #3A0D14); }
+.za-cases .za-intro { color: #F3DAD6; }
+.za-folders { list-style: none; margin: 3.25rem 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 3.5rem 1.5rem; }
+.za-folder { position: relative; display: flex; flex-direction: column; padding: .8rem .8rem 1.35rem; border-radius: 0 10px 10px 10px; background: var(--za-paper); color: var(--za-ink); box-shadow: 0 10px 28px #0007; }
+.za-folder .za-tab {
+  position: absolute; left: 0; bottom: 100%; max-width: 100%; margin: 0; padding: .4rem .95rem .35rem; border-radius: 9px 9px 0 0;
+  background: var(--tab); color: #FFF; font-size: .875rem; font-weight: 600; line-height: 1.35;
+}
+.za-folder img { width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 4px; }
+body.zeroalibi .za-folder h3 { margin: 1.05rem .35rem .4rem; color: var(--za-ink); font-size: 1.5rem; }
+.za-folder p:not(.za-tab) { margin: 0 .35rem; color: #4B2A35; line-height: 1.5; }
+.za-folder .za-free { position: absolute; right: 1.3rem; top: 1.3rem; padding: .15rem .65rem .25rem; border-radius: 4px; background: var(--za-yellow); color: var(--za-ink); font-family: var(--za-display); transform: rotate(3deg); }
+
+.za-facts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2rem clamp(2rem, 6vw, 5rem); margin: 2rem 0 0; }
+.za-facts dt { font-weight: 700; color: var(--text); }
+.za-facts dd { margin: .25rem 0 0; color: var(--text-2); }
+
+@media (max-width: 900px) {
+  .za-folders { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 780px) {
+  .za-hero-grid, .za-play-grid, .za-voicemail-grid { grid-template-columns: minmax(0, 1fr); }
+  .za-hero::before { bottom: auto; height: 46rem; background: linear-gradient(to bottom, #17070C99 0%, #17070CB3 50%, var(--za-night) 100%), url("/assets/img/zeroalibi/office.webp") 45% 0 / cover; }
+  .za-logo { width: min(80%, 19rem); margin-bottom: 1.75rem; }
+  .za-voicemail-photo { min-height: 0; aspect-ratio: 5 / 4; background: linear-gradient(to bottom, transparent 65%, #0E0406), url("/assets/img/zeroalibi/twan.webp") 38% 30% / cover; }
+  .za-voicemail-copy { padding: 1.5rem 16px 3.5rem; }
+  .za-teaser { width: min(100%, 20rem); margin-inline: auto; }
+}
+@media (max-width: 600px) {
+  .za-folders, .za-facts { grid-template-columns: minmax(0, 1fr); }
+  .za-facts { gap: 1.5rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .za-notes li.is-new, .za-phone.is-buzzing { animation: none; }
+}
