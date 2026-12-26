@@ -1,6 +1,6 @@
 /*
- * Shoviq Classic — page styles, loaded after site.css (body.shoviq): the support
- * page and the privacy policy. Warm clay colours, always light; system fonts.
+ * Shoviq Classic — page styles, loaded after site.css (body.shoviq): the
+ * coming-soon and support page, and the privacy policy. Warm clay colours, always light; system fonts.
  */
 body.shoviq {
   --bg: #F3E9DC;
@@ -28,6 +28,11 @@ body.shoviq .sq-page a { color: var(--accent); text-decoration: underline; }
 body.shoviq .sq-head { display: flex; gap: 1rem; align-items: center; margin-bottom: 1rem; }
 body.shoviq .sq-head img { width: 4.5rem; height: 4.5rem; border-radius: 1.05rem; }
 body.shoviq .sq-head h1 { margin: 0; }
+body.shoviq .sq-page .sq-soon {
+  display: inline-block; margin: 0 0 1rem; padding: .5rem 1.1rem;
+  border: 1px solid var(--accent); border-radius: 999px;
+  background: var(--surface); color: var(--accent); font-weight: 700;
+}
 body.shoviq .sq-hero { width: 100%; height: auto; border-radius: 1.25rem; margin: 1.5rem 0 0; }
 body.shoviq .sq-card {
   background: var(--surface);
