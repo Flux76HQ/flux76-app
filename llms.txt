@@ -96,6 +96,7 @@ Coreborn is a calm physics puzzle for iPhone and iPad.
 Zero Alibi is a detective game by Flux76 in which the player searches a phone and finds out who is lying. It is not released yet (coming soon) and is not in any app store.
 
 - Official product page: https://flux76.app/zeroalibi/
+- Privacy policy: https://zeroalibi.app/privacy/ (also /nl/, /de/, /fr/)
 - Platforms: iPhone and iPad; an Android version is in development
 - Cases: six ready, ten planned; the first, De laatste polonaise, is free
 - Languages: the cases are in Dutch; the menus are in Dutch, German, French and English

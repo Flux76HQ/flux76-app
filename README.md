@@ -38,7 +38,7 @@ assets/img/flowercascade/       # Flower Cascade-icoon (uit de app-repo, beta) e
 shoviqclassic/                  # Shoviq Classic: binnenkort- en hulppagina en privacybeleid (Engels; nl/ is de Nederlandse versie)
 assets/shoviqclassic.css        # Shoviq Classic-vormgeving (altijd licht, systeemlettertypen)
 assets/img/shoviqclassic/       # Shoviq Classic-icoon en spelbeeld (hero.jpg)
-zeroalibi/                      # Zero Alibi: binnenkort-pagina in en (hoofdmap), nl, de, fr
+zeroalibi/                      # Zero Alibi: binnenkort-pagina en privacybeleid (privacy/) in en (hoofdmap), nl, de, fr
 assets/zeroalibi.css, .js       # Zero Alibi-vormgeving (altijd donker), binnenkomende berichten en voicemailspeler
 assets/img/zeroalibi/           # Zero Alibi-logo, icoon, zaakbeelden (webp) en per taal share-<taal>.jpg (deelafbeelding, 1200×630); mensen zijn AI-beelden
 assets/media/zeroalibi/         # teaser (Nederlands) en voicemail uit de game
