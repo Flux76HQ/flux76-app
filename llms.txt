@@ -9,6 +9,7 @@
 - Colors of the Day product page: https://flux76.app/colors-of-the-day/
 - Coreborn product page: https://flux76.app/coreborn/ (Dutch: https://flux76.app/coreborn/nl/)
 - Zero Alibi product page: https://flux76.app/zeroalibi/ (Dutch: https://flux76.app/zeroalibi/nl/, German: https://flux76.app/zeroalibi/de/, French: https://flux76.app/zeroalibi/fr/)
+- Shoviq Classic product and support page: https://flux76.app/shoviqclassic/ (Dutch: https://flux76.app/shoviqclassic/nl/)
 - Web apps (PWA) overview: https://flux76.app/pwas/
 - Flux76 company website: https://flux76.com/
 
@@ -101,6 +102,18 @@ Zero Alibi is a detective game by Flux76 in which the player searches a phone an
 - Languages: the cases are in Dutch; the menus are in Dutch, German, French and English
 - No account needed
 - All cases and characters are fictional; the people in the images and their voices are made with AI
+- Developer and publisher: Flux76
+
+## Shoviq Classic
+
+Shoviq Classic is a crate puzzle by Flux76 in which a worker pushes crates across a small 3D board until every crate stands on a goal. It is not released yet (coming soon) and is not in any app store.
+
+- Official product and support page: https://flux76.app/shoviqclassic/ (Dutch: https://flux76.app/shoviqclassic/nl/)
+- Privacy policy: https://flux76.app/shoviqclassic/privacy/ (Dutch: https://flux76.app/shoviqclassic/privacy/nl/)
+- Platforms: iPhone and iPad
+- Minimum operating system: iOS 18.0 or iPadOS 18.0
+- Languages: English, Dutch, German, French, Spanish and Italian
+- No account, no advertising, no tracking
 - Developer and publisher: Flux76
 
 ## Web apps (PWA)
