@@ -197,6 +197,31 @@ const ZERO_ALIBI_CARD = {
 };
 const ZERO_ALIBI_PAGES = { nl: "/zeroalibi/nl/", de: "/zeroalibi/de/", fr: "/zeroalibi/fr/" };
 
+// Homepage card for Shoviq Classic. Its page exists in the languages listed in SHOVIQ_CLASSIC_PAGES.
+const SHOVIQ_CLASSIC_CARD = {
+  en: ["iPhone and iPad · Coming soon", "A crate puzzle. Push every crate onto a goal on a small 3D board."],
+  cs: ["iPhone a iPad · Již brzy", "Logická hra s bednami. Dotlačte na malé 3D desce každou bednu na cíl."],
+  da: ["iPhone og iPad · Kommer snart", "Et kassepuslespil. Skub hver kasse hen på et mål på en lille 3D-bane."],
+  de: ["iPhone und iPad · Demnächst", "Ein Kistenpuzzle. Schiebe auf einem kleinen 3D-Spielfeld jede Kiste auf ein Ziel."],
+  el: ["iPhone και iPad · Σύντομα", "Ένας γρίφος με κιβώτια. Σπρώξε κάθε κιβώτιο σε έναν στόχο, σε μια μικρή τρισδιάστατη πίστα."],
+  es: ["iPhone y iPad · Próximamente", "Un puzle de cajas. Empuja cada caja hasta una meta en un pequeño tablero 3D."],
+  fi: ["iPhone ja iPad · Tulossa pian", "Laatikkopulma. Työnnä jokainen laatikko maaliin pienellä 3D-laudalla."],
+  fr: ["iPhone et iPad · Bientôt", "Un puzzle de caisses. Poussez chaque caisse sur un objectif, sur un petit plateau en 3D."],
+  hu: ["iPhone és iPad · Hamarosan", "Ládatologatós logikai játék. Tolj minden ládát egy célmezőre egy kis 3D-s pályán."],
+  it: ["iPhone e iPad · Prossimamente", "Un rompicapo con le casse. Spingi ogni cassa su un obiettivo in un piccolo tabellone 3D."],
+  ja: ["iPhone・iPad · 近日公開", "木箱を押すパズル。小さな3Dの盤面で、すべての箱をゴールまで運びましょう。"],
+  ko: ["iPhone 및 iPad · 출시 예정", "상자 퍼즐 게임입니다. 작은 3D 보드에서 모든 상자를 목표 지점으로 밀어 보세요."],
+  nl: ["iPhone en iPad · Binnenkort", "Een kistenpuzzel. Duw op een klein 3D-bord elke kist naar een doel."],
+  no: ["iPhone og iPad · Kommer snart", "Et kassepuslespill. Skyv hver kasse til et mål på et lite 3D-brett."],
+  pl: ["iPhone i iPad · Wkrótce", "Łamigłówka ze skrzyniami. Przepchnij każdą skrzynię na cel na małej planszy 3D."],
+  pt: ["iPhone e iPad · Em breve", "Um puzzle de caixas. Empurre cada caixa para um objetivo num pequeno tabuleiro 3D."],
+  sv: ["iPhone och iPad · Kommer snart", "Ett lådpussel. Knuffa varje låda till ett mål på en liten 3D-bana."],
+  tr: ["iPhone ve iPad · Yakında", "Bir sandık bulmacası. Küçük bir 3D tahtada her sandığı bir hedefe it."],
+  uk: ["iPhone та iPad · Незабаром", "Головоломка з ящиками. Заштовхайте кожен ящик на ціль на невеликому 3D-полі."],
+  zh: ["iPhone 和 iPad · 即将推出", "一款推箱子益智游戏。在小巧的 3D 棋盘上，把每个箱子推到目标点。"]
+};
+const SHOVIQ_CLASSIC_PAGES = { nl: "/shoviqclassic/nl/" };
+
 // Pages that offer only some languages (the web-apps copy exists in English and Dutch).
 const ONLY_LANGUAGES = {
   pwas: ["en", "nl"]
@@ -286,6 +311,8 @@ function pageCopy(language, locales) {
       cotd_description: locales.colors.home_description,
       zeroalibi_platform: ZERO_ALIBI_CARD[language][0],
       zeroalibi_description: ZERO_ALIBI_CARD[language][1],
+      shoviqclassic_platform: SHOVIQ_CLASSIC_CARD[language][0],
+      shoviqclassic_description: SHOVIQ_CLASSIC_CARD[language][1],
       coming_note: site.coming,
       pwa_home_title: locales.pwas.home_title,
       pwa_home_more: locales.pwas.home_more,
@@ -383,6 +410,9 @@ async function applyLanguage(language) {
 
   document.querySelectorAll("[data-zeroalibi-link]").forEach((link) => {
     link.href = ZERO_ALIBI_PAGES[activeLanguage] || "/zeroalibi/";
+  });
+  document.querySelectorAll("[data-shoviqclassic-link]").forEach((link) => {
+    link.href = SHOVIQ_CLASSIC_PAGES[activeLanguage] || "/shoviqclassic/";
   });
 }
 
