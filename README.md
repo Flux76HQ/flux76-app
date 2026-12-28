@@ -29,6 +29,7 @@ index.html                      # rustig overzicht van alle apps
 discvault/index.html            # DiscVault-promotiepagina
 colors-of-the-day/index.html    # Colors of the Day-promotiepagina
 pwas/index.html                 # overzicht van de zelf te hosten web-apps (PWA): MealieShopper, HitRadar, Doorbell Map, 3D Print Pricing
+privacy/                        # privacy op de website zelf (Engels; nl/ is de Nederlandse versie), met Runlight
 colors-of-the-day/privacy/      # privacybeleid (Engels; nl/ is de Nederlandse versie)
 coreborn/index.html             # Coreborn-promotiepagina (Engels; nl/ is de Nederlandse versie)
 coreborn/privacy/               # Coreborn-privacybeleid (Engels; nl/ is de Nederlandse versie)
