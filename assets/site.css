@@ -759,3 +759,10 @@ h3 {
     transition-duration: 0.01ms !important;
   }
 }
+
+/* Privacy page of the website itself */
+.legal { max-width: 760px; padding: clamp(56px, 8vw, 96px) 0; }
+.legal h1 { max-width: none; margin-bottom: 18px; font-size: clamp(2.25rem, 5vw, 3.4rem); }
+.legal h2 { margin: 40px 0 12px; font-size: clamp(1.3rem, 2.4vw, 1.6rem); }
+.legal p { line-height: 1.7; }
+.legal-meta { margin-bottom: 28px; }
