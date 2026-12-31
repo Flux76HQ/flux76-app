@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <!--
+    The bank's way back to the Budget Kluis / BudgetVault app. See README.md, "Terugkeer van de bank".
+    The address of this page is registered at Enable Banking by everyone who links a bank: never move it.
+    The query holds the bank's code. So, unlike the other pages: no Runlight, no other files, nothing stored.
+    The policy below only allows the exact script and style in this file. After a change to either one,
+    renew its hash as README.md describes; with an old hash the page only shows its fallback text.
+  -->
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-XgowG2nwTgfjnjjs01UiifY3XLGtjdzKaKquK3FAeLw='; style-src 'sha256-w/VmEIVx5Xm9W7xPebGl61FlWVNnxSF8w1pJ7yhAYM4='; img-src data:; base-uri 'none'; form-action 'none'">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="color-scheme" content="light dark">
+  <meta name="format-detection" content="telephone=no">
+  <title>Budget Kluis | BudgetVault</title>
+  <link rel="icon" href="data:,">
+  <style>
+    :root { --bg: #f4f5fa; --card: #fff; --text: #1a1c28; --muted: #525568; --line: rgba(26, 28, 40, .16); --accent: #0c9aa6; --focus: #1a1c28; }
+    @media (prefers-color-scheme: dark) { :root { --bg: #0c0d15; --card: #181a27; --text: #eceef6; --muted: #b3b6c8; --line: rgba(255, 255, 255, .14); --focus: #eceef6; } }
+    * { box-sizing: border-box; }
+    [hidden] { display: none !important; }
+    body { margin: 0; min-height: 100vh; min-height: 100dvh; display: grid; place-items: center; padding: max(24px, env(safe-area-inset-top)) 20px max(24px, env(safe-area-inset-bottom)); background: var(--bg); color: var(--text); font: 17px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, system-ui, sans-serif; }
+    main { width: 100%; max-width: 400px; padding: 32px 24px; background: var(--card); border: 1px solid var(--line); border-radius: 16px; text-align: center; }
+    svg { display: block; width: 72px; height: 72px; margin: 0 auto 20px; }
+    h1 { margin: 0 0 8px; font-size: 1.5rem; line-height: 1.25; text-wrap: balance; }
+    p { margin: 0; color: var(--muted); text-wrap: pretty; }
+    [lang]:not([hidden]) + [lang] { margin-top: 24px; }
+    a { display: block; margin-top: 24px; padding: 14px 20px; border-radius: 10px; background: var(--accent); color: #14131f; font-weight: 600; text-decoration: none; }
+    a:active { filter: brightness(.92); }
+    a:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }
+  </style>
+</head>
+<body>
+  <main>
+    <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><rect width="512" height="512" rx="116" fill="#0c9aa6"/><rect x="104" y="112" width="304" height="272" rx="44" fill="#fff"/><rect x="140" y="376" width="48" height="36" rx="10" fill="#fff"/><rect x="324" y="376" width="48" height="36" rx="10" fill="#fff"/><circle cx="256" cy="248" r="92" fill="#0c9aa6"/><path d="M256 248V156a92 92 0 0 1 87.5 63.6Z" fill="#ffd166"/><circle cx="256" cy="248" r="34" fill="#fff"/><rect x="376" y="196" width="16" height="104" rx="8" fill="#0c9aa6"/></svg>
+    <!-- Without JavaScript both languages stay visible, with the text for a link that leads nowhere. -->
+    <div lang="nl">
+      <div data-state="ready" hidden>
+        <h1>Terug naar Budget Kluis</h1>
+        <p>De app gaat vanzelf open. Gebeurt dat niet, tik dan op de knop.</p>
+      </div>
+      <div data-state="refused" hidden>
+        <h1>Je bank is niet gekoppeld</h1>
+        <p>Je hebt geen toestemming gegeven of er ging iets mis bij de bank. In de app kun je het opnieuw proberen.</p>
+      </div>
+      <div data-state="empty">
+        <h1>Ga terug naar de app</h1>
+        <p>Deze pagina werkt alleen direct na je bank. Open Budget Kluis en begin daar opnieuw met koppelen.</p>
+      </div>
+      <a data-open hidden>Open de app</a>
+    </div>
+    <div lang="en">
+      <div data-state="ready" hidden>
+        <h1>Back to BudgetVault</h1>
+        <p>The app opens by itself. If it does not, tap the button.</p>
+      </div>
+      <div data-state="refused" hidden>
+        <h1>Your bank is not linked</h1>
+        <p>You did not give permission, or something went wrong at the bank. You can try again in the app.</p>
+      </div>
+      <div data-state="empty">
+        <h1>Go back to the app</h1>
+        <p>This page only works right after your bank. Open BudgetVault and start linking again there.</p>
+      </div>
+      <a data-open hidden>Open the app</a>
+    </div>
+  </main>
+  <!-- data-cfasync: Cloudflare must leave this script as it is. -->
+  <script data-cfasync="false">
+    (() => {
+      const query = new URLSearchParams(location.search);
+      // First of all: the code leaves the address bar and the history.
+      history.replaceState(null, "", location.pathname);
+
+      // A value counts when it is there once, is not empty and is not longer than it can reasonably be.
+      const read = (name, longest) => {
+        const all = query.getAll(name);
+        return all.length === 1 && all[0].length > 0 && all[0].length <= longest ? all[0] : null;
+      };
+      const state = read("state", 256);
+      const code = read("code", 2048);
+
+      // The bank's own error text is never passed on or shown; the app only hears "refused".
+      let target = null;
+      let shown = "empty";
+      if (state && query.has("error")) {
+        target = `budgetvault://bank?state=${encodeURIComponent(state)}&error=refused`;
+        shown = "refused";
+      } else if (state && code) {
+        target = `budgetvault://bank?state=${encodeURIComponent(state)}&code=${encodeURIComponent(code)}`;
+        shown = "ready";
+      }
+
+      const lang = /^nl\b/i.test(navigator.language || "") ? "nl" : "en";
+      document.documentElement.lang = lang;
+      document.title = lang === "nl" ? "Budget Kluis" : "BudgetVault";
+      for (const part of document.querySelectorAll("main > [lang]")) part.hidden = part.lang !== lang;
+      for (const part of document.querySelectorAll("[data-state]")) part.hidden = part.dataset.state !== shown;
+
+      if (!target) return;
+      for (const button of document.querySelectorAll("[data-open]")) {
+        button.href = target;
+        button.hidden = false;
+      }
+      // After loading, so the page with the button is there when the app does not open.
+      addEventListener("load", () => { location.href = target; }, { once: true });
+    })();
+  </script>
+</body>
+</html>

@@ -39,6 +39,7 @@ assets/img/flowercascade/       # Flower Cascade-icoon (uit de app-repo, beta) e
 shoviqclassic/                  # Shoviq Classic: binnenkort- en hulppagina en privacybeleid (Engels; nl/ is de Nederlandse versie)
 assets/shoviqclassic.css        # Shoviq Classic-vormgeving (altijd licht, systeemlettertypen)
 assets/img/shoviqclassic/       # Shoviq Classic-icoon en spelbeeld (hero.jpg)
+budgetvault/bank/               # terugkeer van de bank naar de app Budget Kluis (BudgetVault): vast adres, zonder Runlight
 zeroalibi/                      # Zero Alibi: binnenkort-pagina en privacybeleid (privacy/) in en (hoofdmap), nl, de, fr
 assets/zeroalibi.css, .js       # Zero Alibi-vormgeving (altijd donker), binnenkomende berichten en voicemailspeler
 assets/img/zeroalibi/           # Zero Alibi-logo, icoon, zaakbeelden (webp) en per taal share-<taal>.jpg (deelafbeelding, 1200×630); mensen zijn AI-beelden
@@ -160,3 +161,44 @@ Een gedeelde score uit de app linkt naar `https://flux76.app/colors-of-the-day/c
   `https://app-site-association.cdn-apple.com/a/v1/flux76.app` (Apple's cache, kan even duren) ook.
 - De app moet daarna nog worden ingesteld (`AppInfo.challengeLinkBase` en de capability *Associated Domains*),
   zie de README van `ios_color-of-the-day`. Zet dat pas live nadat deze pagina live is.
+
+## Budget Kluis (BudgetVault)
+
+### Terugkeer van de bank (`/budgetvault/bank/`)
+
+Wie in de app een bank koppelt via Enable Banking, komt na de bank terug op
+`https://flux76.app/budgetvault/bank/`. Enable Banking stuurt alleen naar een https-adres, dus deze pagina
+geeft het antwoord door aan de app.
+
+**Dit adres mag nooit veranderen**, ook de laatste schuine streep niet. Iedereen die een bank koppelt, vult het
+letterlijk in bij de eigen toepassing van Enable Banking. Verplaats of hernoem de map dus niet.
+
+| Binnen | Naar de app |
+|---|---|
+| `?state=…&code=…` | `budgetvault://bank?state=…&code=…` |
+| `?state=…&error=…` (elke fout) | `budgetvault://bank?state=…&error=refused` |
+| iets anders | niets; de pagina zegt dat je in de app opnieuw moet beginnen |
+
+- `state` is hooguit 256 tekens en `code` hooguit 2048. Een lege, dubbele of te lange waarde telt niet mee.
+- De app controleert `state` zelf (`bankReturn` in `core/bank.js` van `Flux76HQ/BudgetVault`).
+- De pagina haalt de gegevens meteen uit de adresbalk en de geschiedenis, en bewaart of verstuurt niets.
+- **Hier staat bewust geen Runlight.** Neem ook geen andere bestanden op, van onszelf of van een ander: alles staat
+  in het ene HTML-bestand. De pagina staat ook niet in `sitemap.xml`.
+- Een Content-Security-Policy laat alleen het script en de stijl in dit bestand toe. Die worden herkend aan een hash.
+  Vernieuw na elke wijziging beide hashes, anders toont de pagina alleen de tekst voor een kapotte link:
+
+```bash
+python3 - <<'EOF'
+import base64, hashlib, re
+path = "budgetvault/bank/index.html"
+page = open(path, encoding="utf-8").read()
+for tag in ("script", "style"):
+    text = re.search(rf"<{tag}[^>]*>(.*?)</{tag}>", page, re.S)[1]
+    digest = base64.b64encode(hashlib.sha256(text.encode()).digest()).decode()
+    page = re.sub(rf"({tag}-src 'sha256-)[^']*", lambda m: m[1] + digest, page)
+open(path, "w", encoding="utf-8").write(page)
+EOF
+```
+
+GitHub Pages en Cloudflare zien het volledige adres van elk bezoek, dus ook de code. Of ze die bewaren, is vanuit deze
+repository niet uit te sluiten. Zonder de privésleutel, die op de telefoon blijft, heeft een ander niets aan de code.
