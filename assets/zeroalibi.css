@@ -76,6 +76,10 @@ body.zeroalibi .za-hero h1 { max-width: 12ch; margin-bottom: 1.4rem; font-size: 
   border-radius: 10px; background: var(--za-yellow); color: var(--za-ink); font-weight: 700; text-decoration: none;
 }
 .za-button:hover { background: #FFDD6B; }
+.za-buttons { display: flex; flex-wrap: wrap; gap: .85rem; margin-top: 2rem; }
+.za-buttons .za-button { margin-top: 0; }
+.za-button-second { background: transparent; color: var(--text); box-shadow: inset 0 0 0 2px var(--za-yellow); }
+.za-button-second:hover { background: #FFFFFF14; }
 
 .za-phone {
   position: relative; overflow: hidden; width: 100%; max-width: 19.5rem; aspect-ratio: 9 / 18.6; justify-self: center;
